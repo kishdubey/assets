@@ -1,0 +1,108 @@
+[
+  {
+    "id": "pd_001",
+    "company_name": "CloudMetrics AI",
+    "industry": "B2B SaaS",
+    "stage": "Seed",
+    "problem": "Engineering teams waste 40% of their time debugging production issues without proper observability tools that understand AI/ML model behavior",
+    "solution": "AI-powered observability platform that automatically detects, diagnoses, and suggests fixes for ML model degradation in production",
+    "market_size": "$12B TAM in ML operations and observability by 2027",
+    "business_model": "Usage-based pricing: $0.10 per 1,000 predictions monitored, Enterprise plans start at $2,500/month",
+    "traction": "15 design partners, 3 paying customers, $8K MRR, 45% MoM growth",
+    "team": "ex-Google ML engineers, previously built observability at Datadog",
+    "ask": "$2M seed round at $10M pre-money valuation",
+    "use_of_funds": "60% engineering, 25% GTM, 15% operations",
+    "key_metrics": {
+      "arr": "$96K",
+      "growth_rate": "45% MoM",
+      "gross_margin": "85%",
+      "net_retention": "120%",
+      "cac_payback": "8 months"
+    }
+  },
+  {
+    "id": "pd_002",
+    "company_name": "ShipFaster",
+    "industry": "Developer Tools",
+    "stage": "Pre-seed",
+    "problem": "Solo developers spend 2-3 weeks setting up boilerplate code before they can validate their SaaS idea",
+    "solution": "One-command CLI that generates production-ready SaaS boilerplate with auth, billing, admin dashboard, and deployment in under 5 minutes",
+    "market_size": "$8B indie developer and micro-SaaS market, growing 30% annually",
+    "business_model": "One-time license: $299 for indie, $999 for teams, $2,999 for agencies with unlimited projects",
+    "traction": "127 paying customers, $34K in revenue (first 60 days), featured on Hacker News (#1), Product Hunt (#2)",
+    "team": "Solo technical founder, 10+ years building SaaS, previously scaled startup to $2M ARR",
+    "ask": "$500K pre-seed to hire 2 engineers and growth marketer",
+    "use_of_funds": "50% team, 30% marketing, 20% infrastructure",
+    "key_metrics": {
+      "revenue": "$34K lifetime",
+      "customers": 127,
+      "conversion_rate": "8.3%",
+      "churn": "0% (one-time purchase)",
+      "nps": 72
+    }
+  },
+  {
+    "id": "pd_003",
+    "company_name": "DataRoom AI",
+    "industry": "FinTech",
+    "stage": "Seed",
+    "problem": "M&A due diligence takes 90+ days and costs $200K+ in legal fees because document review is manual",
+    "solution": "AI-powered virtual data room that automatically extracts, categorizes, and flags risks in legal documents for M&A transactions",
+    "market_size": "$5.2B virtual data room market, $850B M&A advisory market",
+    "business_model": "Per-deal pricing: $5K-$50K depending on deal size, plus $500/month base subscription",
+    "traction": "12 completed deals, $380K revenue, partnerships with 2 law firms",
+    "team": "CEO: ex-Morgan Stanley M&A, CTO: ex-Meta AI researcher, COO: 2x startup CFO",
+    "ask": "$3M seed at $12M post-money",
+    "use_of_funds": "40% AI/ML development, 35% sales, 25% compliance and security",
+    "key_metrics": {
+      "revenue": "$380K",
+      "deals_closed": 12,
+      "avg_deal_size": "$18K",
+      "time_to_close": "45 days (vs 90 industry avg)",
+      "pipeline": "$2.3M"
+    }
+  },
+  {
+    "id": "pd_004",
+    "company_name": "NurseFlow",
+    "industry": "HealthTech",
+    "stage": "Series A",
+    "problem": "Hospital nurse scheduling is done manually, causing $9B/year in overtime costs and 35% nurse burnout rate",
+    "solution": "AI scheduling platform that optimizes nurse shifts considering skills, certifications, preferences, and patient acuity in real-time",
+    "market_size": "$4.1B healthcare workforce management software market",
+    "business_model": "$15 per nurse per month, typical hospital: 800 nurses = $144K/year",
+    "traction": "18 hospitals, 14K nurses, $2.1M ARR, 110% net revenue retention",
+    "team": "CEO: former hospital COO, CTO: led scheduling at Amazon Logistics, CMO: built Salesforce health vertical",
+    "ask": "$8M Series A at $35M pre-money",
+    "use_of_funds": "45% sales and partnerships, 30% product, 25% customer success",
+    "key_metrics": {
+      "arr": "$2.1M",
+      "growth": "25% QoQ",
+      "customer_count": 18,
+      "nrr": "110%",
+      "roi_for_customers": "340% (avg $450K savings per hospital annually)"
+    }
+  },
+  {
+    "id": "pd_005",
+    "company_name": "LeadForge",
+    "industry": "Sales Tech",
+    "stage": "Seed",
+    "problem": "Sales teams waste 60% of time on unqualified leads because intent data is siloed and inaccurate",
+    "solution": "Real-time B2B intent platform aggregating 40+ data sources to score and prioritize leads based on buying signals",
+    "market_size": "$3.8B sales intelligence market growing at 12% CAGR",
+    "business_model": "Tiered SaaS: $499/mo (50 leads), $1,999/mo (250 leads), Enterprise custom pricing",
+    "traction": "340 customers, $620K ARR, 15% MoM growth, 89% gross retention",
+    "team": "Repeat founders (previous exit to HubSpot), VP Sales from Gong, Head of Eng from Clearbit",
+    "ask": "$2.5M seed round",
+    "use_of_funds": "50% GTM, 30% product/data infrastructure, 20% operations",
+    "key_metrics": {
+      "arr": "$620K",
+      "customers": 340,
+      "cac": "$850",
+      "ltv": "$8,500",
+      "payback_period": "6 months",
+      "churn": "3% monthly"
+    }
+  }
+]

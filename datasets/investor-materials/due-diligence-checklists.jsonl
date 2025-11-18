@@ -1,0 +1,287 @@
+[
+  {
+    "id": "dd_001",
+    "category": "Financial Due Diligence",
+    "stage": "Seed",
+    "checklist": [
+      {
+        "item": "Cap table and ownership structure",
+        "details": "Request fully diluted cap table with all equity grants, SAFEs, convertible notes, and option pool",
+        "red_flags": "Missing shareholders, unclear ownership percentages, excessive dilution",
+        "priority": "critical"
+      },
+      {
+        "item": "Financial statements (last 24 months)",
+        "details": "P&L, balance sheet, cash flow statement - even if pre-revenue, track all expenses",
+        "red_flags": "Unexplained large expenses, personal expenses mixed in, missing documentation",
+        "priority": "critical"
+      },
+      {
+        "item": "Revenue metrics and cohorts",
+        "details": "MRR/ARR breakdown by customer, cohort retention analysis, revenue by plan/tier",
+        "red_flags": "One customer > 30% of revenue, high churn in early cohorts, fake/inflated numbers",
+        "priority": "critical"
+      },
+      {
+        "item": "Customer contracts",
+        "details": "Review top 10 customer contracts for terms, payment schedules, cancellation clauses",
+        "red_flags": "Annual contracts paid monthly, easy cancellation terms, custom pricing that's unprofitable",
+        "priority": "high"
+      },
+      {
+        "item": "Burn rate and runway calculation",
+        "details": "Monthly burn for last 6 months, projected burn for next 12 months, scenario analysis",
+        "red_flags": "Increasing burn without corresponding growth, <6 months runway, no financial plan",
+        "priority": "critical"
+      },
+      {
+        "item": "Unit economics",
+        "details": "CAC, LTV, payback period, gross margin by customer segment",
+        "red_flags": "LTV:CAC < 3:1, payback > 18 months, negative gross margins, unsustainable discounting",
+        "priority": "high"
+      },
+      {
+        "item": "Previous fundraising documents",
+        "details": "All SAFEs, notes, prior equity rounds - terms, valuations, investor rights",
+        "red_flags": "Onerous investor rights, participating preferred, unclear conversion terms",
+        "priority": "critical"
+      },
+      {
+        "item": "Tax compliance",
+        "details": "Corporate tax filings, payroll tax compliance, state registrations",
+        "red_flags": "Unfiled returns, outstanding tax liabilities, operating in states without registration",
+        "priority": "medium"
+      }
+    ],
+    "estimated_time": "2-3 weeks",
+    "typical_issues_found": "85% of seed companies have cap table errors, 60% lack proper revenue recognition policies"
+  },
+  {
+    "id": "dd_002",
+    "category": "Legal Due Diligence",
+    "stage": "Series A",
+    "checklist": [
+      {
+        "item": "Corporate structure and compliance",
+        "details": "Certificate of incorporation, bylaws, board minutes, 409A valuations, Delaware franchise tax compliance",
+        "red_flags": "Missing board approvals, expired 409A, delinquent franchise tax, unauthorized stock issuances",
+        "priority": "critical"
+      },
+      {
+        "item": "IP ownership and assignments",
+        "details": "Employee IP assignment agreements (all employees and contractors), patent filings, trademark registrations",
+        "red_flags": "Missing IP assignments from early employees/founders, IP created before incorporation, contractor IP not assigned",
+        "priority": "critical"
+      },
+      {
+        "item": "Material contracts",
+        "details": "Customer contracts >$50K, vendor contracts >$25K, partnership agreements, NDAs",
+        "red_flags": "Auto-renewal terms, unfavorable indemnification, unlimited liability, missing key agreements",
+        "priority": "high"
+      },
+      {
+        "item": "Employment agreements and offer letters",
+        "details": "All C-level agreements, stock option grants, employment offer letters, consultant agreements",
+        "red_flags": "No at-will employment clauses, excessive severance, acceleration on single trigger, missing confidentiality",
+        "priority": "high"
+      },
+      {
+        "item": "Litigation and disputes",
+        "details": "Any threatened or actual litigation, IP disputes, employment claims, customer disputes",
+        "red_flags": "Undisclosed litigation, pattern of customer disputes, IP infringement claims",
+        "priority": "critical"
+      },
+      {
+        "item": "Regulatory compliance",
+        "details": "Privacy policies (GDPR, CCPA), terms of service, data processing agreements, SOC 2 compliance",
+        "red_flags": "No privacy policy, non-compliant data handling, missing DPAs for EU customers, no security certifications",
+        "priority": "high"
+      },
+      {
+        "item": "Licenses and permits",
+        "details": "Business licenses, industry-specific permits, software licenses for third-party tools",
+        "red_flags": "Operating without required licenses, GPL contamination, unlicensed software use",
+        "priority": "medium"
+      },
+      {
+        "item": "Real property and leases",
+        "details": "Office leases, equipment leases, co-location agreements",
+        "red_flags": "Personal guarantees on leases, unfavorable early termination terms, undisclosed lease obligations",
+        "priority": "low"
+      }
+    ],
+    "estimated_time": "3-4 weeks",
+    "typical_issues_found": "40% of Series A companies have IP assignment gaps, 30% have compliance issues"
+  },
+  {
+    "id": "dd_003",
+    "category": "Technical Due Diligence",
+    "stage": "Series A",
+    "checklist": [
+      {
+        "item": "Architecture and scalability review",
+        "details": "System architecture diagrams, database schema, API design, infrastructure-as-code",
+        "red_flags": "Monolithic architecture with no scaling plan, hardcoded configs, single points of failure, no load testing",
+        "priority": "critical"
+      },
+      {
+        "item": "Code quality assessment",
+        "details": "GitHub repo access, code review of core modules, test coverage analysis, code documentation",
+        "red_flags": "<30% test coverage, no CI/CD, poor code documentation, extensive tech debt, security vulnerabilities",
+        "priority": "high"
+      },
+      {
+        "item": "Security practices",
+        "details": "Security audit results, penetration test reports, access control policies, secrets management, incident response plan",
+        "red_flags": "No security audits, credentials in code, no MFA, admin access shared, no incident response plan",
+        "priority": "critical"
+      },
+      {
+        "item": "Infrastructure and DevOps",
+        "details": "Cloud architecture (AWS/GCP/Azure), deployment processes, monitoring and alerting, disaster recovery",
+        "red_flags": "Manual deployments, no monitoring, no backups, single region deployment, root access shared",
+        "priority": "high"
+      },
+      {
+        "item": "Data management",
+        "details": "Data models, backup procedures, data retention policies, PII handling, database performance",
+        "red_flags": "No backups, unencrypted PII, no data retention policy, database performance issues at scale",
+        "priority": "critical"
+      },
+      {
+        "item": "Third-party dependencies",
+        "details": "All external APIs, open source libraries, SaaS tools, dependency update policies",
+        "red_flags": "Deprecated dependencies, no dependency management, reliance on unmaintained libraries, vendor lock-in risks",
+        "priority": "medium"
+      },
+      {
+        "item": "Product roadmap and technical vision",
+        "details": "12-month technical roadmap, architectural plans, technical debt backlog, R&D initiatives",
+        "red_flags": "No clear technical vision, massive tech debt with no plan to address, unrealistic roadmap",
+        "priority": "medium"
+      },
+      {
+        "item": "Engineering team and processes",
+        "details": "Team structure, engineering practices (agile/scrum), code review processes, documentation standards",
+        "red_flags": "High engineer turnover, no code review process, single person knows critical systems, poor documentation",
+        "priority": "high"
+      }
+    ],
+    "estimated_time": "2-3 weeks",
+    "typical_issues_found": "70% of startups have security vulnerabilities, 50% have scalability concerns"
+  },
+  {
+    "id": "dd_004",
+    "category": "Commercial Due Diligence",
+    "stage": "Growth",
+    "checklist": [
+      {
+        "item": "Market size validation",
+        "details": "TAM/SAM/SOM analysis, market research reports, customer interviews to validate market size claims",
+        "red_flags": "Top-down only market sizing, market size declining, no primary research",
+        "priority": "high"
+      },
+      {
+        "item": "Competitive analysis",
+        "details": "Competitive matrix, win/loss analysis, pricing comparison, feature comparison, moat assessment",
+        "red_flags": "No clear differentiation, losing to competitors on price, weak competitive intelligence",
+        "priority": "high"
+      },
+      {
+        "item": "Customer reference calls",
+        "details": "Speak with 8-10 customers - mix of early and recent, various sizes, different use cases",
+        "red_flags": "Customers considering switching, low NPS, limited use of product, high implementation effort",
+        "priority": "critical"
+      },
+      {
+        "item": "Sales pipeline analysis",
+        "details": "CRM data export, pipeline by stage, win rates, sales cycle length, ACV trends",
+        "red_flags": "Declining win rates, lengthening sales cycles, pipeline coverage <3x quota, high discount rates",
+        "priority": "critical"
+      },
+      {
+        "item": "Marketing effectiveness",
+        "details": "Marketing qualified leads, conversion rates by channel, CAC by channel, brand awareness metrics",
+        "red_flags": "Single channel dependency, increasing CAC, poor lead quality, low conversion rates",
+        "priority": "medium"
+      },
+      {
+        "item": "Customer success and support",
+        "details": "Support ticket volume, resolution times, customer health scores, expansion pipeline, churn reasons",
+        "red_flags": "Increasing ticket volume, slow response times, high-risk customer segments, preventable churn",
+        "priority": "high"
+      },
+      {
+        "item": "Partnerships and channels",
+        "details": "Partner agreements, revenue from partners, co-marketing efforts, integration ecosystem",
+        "red_flags": "Partner conflicts, low partner-sourced revenue, weak partnerships, missing strategic alliances",
+        "priority": "medium"
+      },
+      {
+        "item": "Pricing and packaging",
+        "details": "Pricing strategy, plan/tier analysis, pricing experiments, customer value perception",
+        "red_flags": "Confused pricing, race to bottom, leaving money on table, high plan downgrade rate",
+        "priority": "medium"
+      }
+    ],
+    "estimated_time": "3-4 weeks",
+    "typical_issues_found": "80% of companies overestimate TAM by 2-3x, 45% have customer concentration risk"
+  },
+  {
+    "id": "dd_005",
+    "category": "HR and Culture Due Diligence",
+    "stage": "Series B+",
+    "checklist": [
+      {
+        "item": "Organizational structure",
+        "details": "Org chart, reporting relationships, team sizes by department, span of control analysis",
+        "red_flags": "Unclear reporting lines, too many direct reports, organizational bottlenecks, missing key roles",
+        "priority": "medium"
+      },
+      {
+        "item": "Compensation and equity",
+        "details": "Salary bands by role/level, equity refresh program, option pool size, employee equity ownership",
+        "red_flags": "Below-market compensation, no equity refresh, depleted option pool, founder equity issues",
+        "priority": "high"
+      },
+      {
+        "item": "Talent retention and turnover",
+        "details": "Voluntary turnover rate, regrettable attrition, exit interview themes, tenure by department",
+        "red_flags": ">20% annual turnover, executive departures, pattern of departures in specific teams",
+        "priority": "critical"
+      },
+      {
+        "item": "Employee satisfaction",
+        "details": "Employee survey results, Glassdoor reviews, eNPS scores, anonymous feedback",
+        "red_flags": "Low eNPS (<20), negative Glassdoor trends, toxic culture indicators, leadership concerns",
+        "priority": "high"
+      },
+      {
+        "item": "Hiring and recruitment",
+        "details": "Time to hire, offer acceptance rate, recruitment pipeline, employer brand strength",
+        "red_flags": "Long time-to-hire, low offer acceptance, difficulty hiring key roles, poor employer brand",
+        "priority": "medium"
+      },
+      {
+        "item": "Performance management",
+        "details": "Performance review process, PIPs and terminations, promotion criteria, career development programs",
+        "red_flags": "No formal review process, high PIP failure rate, no career ladders, favoritism concerns",
+        "priority": "medium"
+      },
+      {
+        "item": "Diversity and inclusion",
+        "details": "Diversity metrics by level, inclusion survey results, D&I programs and initiatives",
+        "red_flags": "No diversity tracking, homogenous leadership, lack of D&I initiatives, hostile environment claims",
+        "priority": "medium"
+      },
+      {
+        "item": "Compliance and policies",
+        "details": "Employee handbook, harassment training, compliance training, HR policies and procedures",
+        "red_flags": "No employee handbook, missing required training, outdated policies, HR compliance issues",
+        "priority": "high"
+      }
+    ],
+    "estimated_time": "2-3 weeks",
+    "typical_issues_found": "60% of high-growth startups have retention issues, 35% have compensation gaps"
+  }
+]

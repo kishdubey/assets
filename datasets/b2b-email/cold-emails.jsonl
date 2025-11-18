@@ -1,0 +1,173 @@
+[
+  {
+    "id": "cold_001",
+    "industry": "SaaS",
+    "persona": "VP Engineering",
+    "subject": "Cutting code review time at {company}",
+    "body": "Hi {first_name},\n\nSaw that {company} just raised Series B and is scaling the engineering team – congrats!\n\nQuick question: as you scale from {current_team_size} to 100+ engineers, how are you planning to maintain code quality without code reviews becoming a bottleneck?\n\nWe help engineering teams at companies like {competitor_1} and {competitor_2} cut code review time by 50% using AI that catches bugs and security issues before your team does.\n\nWorth a 15-min chat to see if we can help {company}?\n\nBest,\n{sender_name}",
+    "personalization_variables": ["company", "first_name", "current_team_size", "competitor_1", "competitor_2", "sender_name"],
+    "call_to_action": "Book 15-min call",
+    "expected_response_rate": "12-15%",
+    "best_send_time": "Tuesday-Thursday, 10am local time",
+    "tips": [
+      "Research recent funding/team growth on LinkedIn",
+      "Mention 2 competitors they'd recognize",
+      "Keep under 100 words",
+      "Ask a question they care about"
+    ]
+  },
+  {
+    "id": "cold_002",
+    "industry": "E-commerce",
+    "persona": "Head of Marketing",
+    "subject": "Your Q4 content strategy",
+    "body": "Hi {first_name},\n\nI was looking at {company}'s blog and noticed you haven't posted since {last_post_date}.\n\nI'm guessing content creation fell off the priority list as you focused on Black Friday/holiday prep?\n\nWe work with e-commerce brands like {competitor_1} and {competitor_2} to produce 12 SEO-optimized blog posts per month (vs their previous 1-2).\n\nResult: 3x organic traffic in 6 months, which typically means 15-20 additional qualified leads monthly.\n\nWant me to send over 3 sample topics for {company} that we'd write if we worked together?\n\nNo obligation – just want to show you what's possible.\n\n{sender_name}",
+    "personalization_variables": ["first_name", "company", "last_post_date", "competitor_1", "competitor_2", "sender_name"],
+    "call_to_action": "Reply for sample topics",
+    "expected_response_rate": "18-22%",
+    "best_send_time": "Monday morning or Wednesday afternoon",
+    "tips": [
+      "Research their blog - specific dates show you did homework",
+      "Offer value upfront (sample topics) before asking for time",
+      "Quantify results",
+      "Low-commitment CTA"
+    ]
+  },
+  {
+    "id": "cold_003",
+    "industry": "FinTech",
+    "persona": "CFO",
+    "subject": "The investor update you sent last week",
+    "body": "Hi {first_name},\n\n{mutual_connection} forwarded me the investor update you sent last week.\n\nImpressive growth (45% QoQ is no joke!) but I noticed you're spending a significant amount of time pulling data from multiple tools to create these updates.\n\nMost CFOs I talk to at your stage (Series A, $2-5M ARR) spend 3-5 hours monthly on investor updates.\n\nWe built a tool that auto-generates these updates in about 10 minutes by pulling from Stripe, your bank, and cap table.\n\nWant to see a demo using your actual data? I can show you what your next investor update would look like in our tool.\n\n{sender_name}",
+    "personalization_variables": ["first_name", "mutual_connection", "sender_name"],
+    "call_to_action": "See demo with your data",
+    "expected_response_rate": "25-30%",
+    "best_send_time": "First week of the month (when they're preparing updates)",
+    "tips": [
+      "Having a mutual connection is powerful - always mention if you have one",
+      "Specific time savings (3-5 hours) resonates with CFOs",
+      "Offering to use their actual data makes demo compelling",
+      "Compliment before pitching"
+    ]
+  },
+  {
+    "id": "cold_004",
+    "industry": "B2B SaaS",
+    "persona": "CEO/Founder",
+    "subject": "Saw your Product Hunt launch",
+    "body": "Hi {first_name},\n\nCongrats on the Product Hunt launch yesterday – saw you hit #3! 🚀\n\nI run {sender_company}, and we went through a similar launch 6 months ago. The signup spike is exciting, but the real work is converting those tire-kickers into paying customers.\n\nWe had a 4% conversion rate from our PH launch initially. After implementing an automated onboarding email sequence, that jumped to 14%.\n\nIf you'd like, I'm happy to share the exact sequence we used (emails, timing, CTAs). No strings attached – I remember how overwhelming those first few weeks post-launch are.\n\nJust reply and I'll send it over.\n\n{sender_name}\n\nPS - Love the positioning around {specific_feature} – that's a clear differentiator.",
+    "personalization_variables": ["first_name", "sender_company", "sender_name", "specific_feature"],
+    "call_to_action": "Reply to get email sequence",
+    "expected_response_rate": "30-35%",
+    "best_send_time": "1-2 days after their Product Hunt launch",
+    "tips": [
+      "Time it right - message when they're thinking about conversion",
+      "Offer free value (no pitch)",
+      "Show you understand their challenge",
+      "Specific details (14% conversion) build credibility",
+      "PS line shows you actually looked at their product"
+    ]
+  },
+  {
+    "id": "cold_005",
+    "industry": "Healthcare Tech",
+    "persona": "VP of Operations",
+    "subject": "Question about {company}'s HIPAA compliance",
+    "body": "Hi {first_name},\n\nI noticed {company} recently added telemedicine capabilities based on your latest product update.\n\nQuick question: how are you handling HIPAA-compliant data storage and video streaming? Most health tech companies we work with struggle with this when scaling.\n\nWe provide HIPAA-compliant infrastructure (SOC 2 Type II, BAAs included) for health tech companies like {competitor_1} and {competitor_2}.\n\nTypically saves 6-8 months of compliance work and $50K+ in audit/legal fees.\n\nWorth a conversation?\n\n{sender_name}",
+    "personalization_variables": ["first_name", "company", "competitor_1", "competitor_2", "sender_name"],
+    "call_to_action": "Schedule call",
+    "expected_response_rate": "20-25%",
+    "best_send_time": "Tuesday-Wednesday morning",
+    "tips": [
+      "Compliance/security is always top-of-mind for healthcare",
+      "Ask about a real challenge they're facing",
+      "Quantify time and cost savings",
+      "Reference similar companies for credibility"
+    ]
+  },
+  {
+    "id": "cold_006",
+    "industry": "Developer Tools",
+    "persona": "CTO",
+    "subject": "Your Stack Overflow post from last week",
+    "body": "Hi {first_name},\n\nI saw your Stack Overflow post about optimizing PostgreSQL queries at scale.\n\nWe ran into the same exact issue at {sender_company} when we hit 10M+ rows. Spent 2 weeks trying different indexing strategies before we found a solution.\n\nI wrote up what worked for us: {blog_post_url}\n\nThought you might find it useful. If you want to chat about your specific setup, happy to jump on a quick call – no sales pitch, just comparing notes.\n\n{sender_name}",
+    "personalization_variables": ["first_name", "sender_company", "blog_post_url", "sender_name"],
+    "call_to_action": "Read blog post or schedule call",
+    "expected_response_rate": "35-40%",
+    "best_send_time": "Within 48 hours of their SO post",
+    "tips": [
+      "Finding them on Stack Overflow shows deep research",
+      "Offer solution to their actual problem",
+      "No immediate pitch – build relationship first",
+      "Technical founders appreciate technical help"
+    ]
+  },
+  {
+    "id": "cold_007",
+    "industry": "E-learning",
+    "persona": "Head of Product",
+    "subject": "Your user churn",
+    "body": "Hi {first_name},\n\n{company} has great content (I actually took your course on {course_topic} last month), but I'm curious about your D7 retention.\n\nMost e-learning platforms we've analyzed have 25-35% D7 retention. The ones above 50% all have one thing in common: personalized onboarding based on the user's learning goal.\n\nWe built a tool that analyzes user signup data and creates personalized learning paths. Typical result: 15-20% improvement in D7 retention.\n\nFor a platform with {estimated_users} users, that's roughly {calculated_value} additional active learners monthly.\n\nInterested in seeing how this would work for {company}?\n\n{sender_name}",
+    "personalization_variables": ["first_name", "company", "course_topic", "estimated_users", "calculated_value", "sender_name"],
+    "call_to_action": "See demo",
+    "expected_response_rate": "22-28%",
+    "best_send_time": "Wednesday-Thursday",
+    "tips": [
+      "Being a customer gives you credibility and insight",
+      "Speak in metrics they care about (D7 retention)",
+      "Calculate the impact for THEIR business",
+      "Show you understand their industry"
+    ]
+  },
+  {
+    "id": "cold_008",
+    "industry": "Real Estate Tech",
+    "persona": "VP of Sales",
+    "subject": "Your LinkedIn post about lead quality",
+    "body": "Hi {first_name},\n\nSaw your post about getting 1,000 leads/month but only 50 being qualified.\n\nThat 5% qualification rate is brutal. Guessing your sales team is frustrated spending 80% of their time on tire-kickers?\n\nWe work with real estate tech companies to filter leads before they hit your CRM using:\n- Property value thresholds\n- Buyer intent signals\n- Pre-qualification criteria\n\nTypical result: 5% → 25% qualification rate, which means your team focuses on 250 qualified leads instead of 50.\n\nThat's 5x more pipeline from the same ad spend.\n\nWant to see how we'd set this up for {company}?\n\n{sender_name}",
+    "personalization_variables": ["first_name", "company", "sender_name"],
+    "call_to_action": "See setup for their business",
+    "expected_response_rate": "28-32%",
+    "best_send_time": "Within 24 hours of their LinkedIn post",
+    "tips": [
+      "Reference specific pain point from their social media",
+      "Quantify the impact (5x more qualified leads)",
+      "Speak to sales team frustration (common pain point)",
+      "Fast follow-up while post is fresh"
+    ]
+  },
+  {
+    "id": "cold_009",
+    "industry": "HR Tech",
+    "persona": "Chief People Officer",
+    "subject": "Your hiring plan for 2025",
+    "body": "Hi {first_name},\n\nI saw on {company}'s careers page you're hiring for 15 open positions.\n\nQuick question: are you using AI to screen resumes before your team reviews them?\n\nMost HR teams we work with review 100-300 resumes per position. If you're doing that manually for 15 positions, that's 1,500-4,500 resumes.\n\nAt an average of 3 minutes per resume, that's 75-225 hours of manual screening work.\n\nWe built an AI screening tool that handles this in about 2 hours total, while maintaining (or improving) quality of candidates who make it to interviews.\n\nInterested in a demo using one of your actual job postings?\n\n{sender_name}",
+    "personalization_variables": ["first_name", "company", "sender_name"],
+    "call_to_action": "Book demo",
+    "expected_response_rate": "18-24%",
+    "best_send_time": "Early in the week",
+    "tips": [
+      "Research their careers page for specific numbers",
+      "Do the math for them (75-225 hours is compelling)",
+      "Offer to demo with their actual job posting",
+      "CPOs care about time savings and candidate quality"
+    ]
+  },
+  {
+    "id": "cold_010",
+    "industry": "Legal Tech",
+    "persona": "Managing Partner",
+    "subject": "Contract review automation",
+    "body": "Hi {first_name},\n\nI was speaking with {mutual_connection} at {law_firm} and they mentioned you're handling a high volume of contract reviews.\n\n{law_firm} was in a similar position 6 months ago – junior associates spending 40+ hours/week on initial contract review.\n\nThey implemented our AI contract analyzer, which:\n- Scans contracts for standard clauses\n- Flags risky terms\n- Suggests edits based on firm preferences\n\nTheir junior associates now spend 10 hours/week on initial review (vs 40), and they can bill those saved hours to higher-value work.\n\nThat's 30 billable hours/week × $250/hour = $7,500/week in recovered billing capacity.\n\nInterested in seeing how this would work for {company}?\n\n{sender_name}",
+    "personalization_variables": ["first_name", "mutual_connection", "law_firm", "company", "sender_name"],
+    "call_to_action": "Schedule demo",
+    "expected_response_rate": "24-30%",
+    "best_send_time": "Monday or Tuesday morning",
+    "tips": [
+      "Law firms care about billable hours",
+      "Calculate recovered billing capacity in dollars",
+      "Reference similar firm (social proof)",
+      "Mutual connection adds credibility"
+    ]
+  }
+]

@@ -1,0 +1,113 @@
+[
+  {
+    "id": "scraper_001",
+    "pattern_name": "LinkedIn Profile Scraper",
+    "use_case": "Extract professional information from LinkedIn profiles",
+    "difficulty": "Medium",
+    "rate_limits": "Strict - use residential proxies, rotate user agents, max 50 requests/hour",
+    "code_template": "```python\nimport requests\nfrom bs4 import BeautifulSoup\nimport time\nimport random\n\nclass LinkedInScraper:\n    def __init__(self, proxy_list=None):\n        self.session = requests.Session()\n        self.proxy_list = proxy_list or []\n        self.user_agents = [\n            'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36',\n            'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36'\n        ]\n    \n    def scrape_profile(self, profile_url):\n        headers = {\n            'User-Agent': random.choice(self.user_agents),\n            'Accept-Language': 'en-US,en;q=0.9',\n        }\n        \n        # Add authentication cookies if available\n        cookies = self.get_auth_cookies()\n        \n        response = self.session.get(\n            profile_url,\n            headers=headers,\n            cookies=cookies,\n            proxies=self.get_random_proxy(),\n            timeout=10\n        )\n        \n        if response.status_code != 200:\n            return None\n        \n        soup = BeautifulSoup(response.content, 'html.parser')\n        \n        profile_data = {\n            'name': self.extract_name(soup),\n            'headline': self.extract_headline(soup),\n            'location': self.extract_location(soup),\n            'about': self.extract_about(soup),\n            'experience': self.extract_experience(soup),\n            'education': self.extract_education(soup),\n            'skills': self.extract_skills(soup)\n        }\n        \n        # Rate limiting\n        time.sleep(random.uniform(2, 5))\n        \n        return profile_data\n    \n    def extract_name(self, soup):\n        name_elem = soup.select_one('h1.text-heading-xlarge')\n        return name_elem.text.strip() if name_elem else None\n    \n    def extract_headline(self, soup):\n        headline_elem = soup.select_one('div.text-body-medium')\n        return headline_elem.text.strip() if headline_elem else None\n    \n    def get_random_proxy(self):\n        if not self.proxy_list:\n            return None\n        proxy = random.choice(self.proxy_list)\n        return {'http': proxy, 'https': proxy}\n```",
+    "dom_selectors": {
+      "name": "h1.text-heading-xlarge",
+      "headline": "div.text-body-medium",
+      "location": "span.text-body-small.inline.t-black--light.break-words",
+      "about": "section[data-section='summary'] div.display-flex",
+      "experience": "section[data-section='experience'] ul.pvs-list",
+      "skills": "section[data-section='skills'] div.display-flex"
+    },
+    "anti_detection": [
+      "Use residential proxies (not datacenter)",
+      "Rotate user agents from real browsers",
+      "Mimic human behavior (random delays 2-5s between requests)",
+      "Use authenticated session (login first)",
+      "Limit to 50 profiles per day per IP",
+      "Use browser automation (Playwright/Puppeteer) instead of requests for better stealth"
+    ],
+    "error_handling": {
+      "rate_limited": "Retry after exponential backoff (1min, 5min, 15min)",
+      "blocked_ip": "Switch to next proxy",
+      "captcha": "Use anti-captcha service or pause scraping",
+      "profile_not_found": "Return None, log for investigation"
+    },
+    "pricing_model": "$0.10 per profile scraped"
+  },
+  {
+    "id": "scraper_002",
+    "pattern_name": "Product Hunt Daily Digest Scraper",
+    "use_case": "Get daily top products from Product Hunt",
+    "difficulty": "Easy",
+    "rate_limits": "None - has public API, but scraping HTML works for simple cases",
+    "code_template": "```python\nimport requests\nfrom bs4 import BeautifulSoup\nfrom datetime import datetime, timedelta\n\nclass ProductHuntScraper:\n    BASE_URL = 'https://www.producthunt.com'\n    \n    def scrape_daily_products(self, date=None):\n        \"\"\"Scrape top products for a given date\"\"\"\n        if date is None:\n            date = datetime.now().strftime('%Y-%m-%d')\n        \n        url = f'{self.BASE_URL}/posts/{date}'\n        \n        response = requests.get(url, headers={\n            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'\n        })\n        \n        soup = BeautifulSoup(response.content, 'html.parser')\n        \n        products = []\n        product_cards = soup.select('div[data-test=\"post-item\"]')\n        \n        for card in product_cards:\n            product = {\n                'name': self.extract_text(card, 'h3'),\n                'tagline': self.extract_text(card, 'p'),\n                'upvotes': self.extract_upvotes(card),\n                'url': self.extract_url(card),\n                'thumbnail': self.extract_thumbnail(card),\n                'topics': self.extract_topics(card)\n            }\n            products.append(product)\n        \n        return products\n    \n    def extract_upvotes(self, card):\n        upvote_elem = card.select_one('button[aria-label*=\"upvote\"]')\n        if upvote_elem:\n            text = upvote_elem.text.strip()\n            return int(text) if text.isdigit() else 0\n        return 0\n    \n    def extract_topics(self, card):\n        topic_elems = card.select('a[href^=\"/topics/\"]')\n        return [elem.text.strip() for elem in topic_elems]\n```",
+    "dom_selectors": {
+      "product_container": "div[data-test='post-item']",
+      "name": "h3",
+      "tagline": "p",
+      "upvotes": "button[aria-label*='upvote']",
+      "topics": "a[href^='/topics/']"
+    },
+    "anti_detection": [
+      "Standard user agent is sufficient",
+      "No authentication required",
+      "Respectful rate limiting (1 request per 2 seconds)"
+    ],
+    "pricing_model": "$0.01 per day of data"
+  },
+  {
+    "id": "scraper_003",
+    "pattern_name": "Twitter/X Profile & Tweet Scraper",
+    "use_case": "Extract tweets, followers, engagement metrics from Twitter profiles",
+    "difficulty": "Hard",
+    "rate_limits": "Very strict - use official API or Nitter instances",
+    "code_template": "```python\nimport requests\nfrom datetime import datetime\nimport time\n\nclass TwitterScraper:\n    \"\"\"Using Nitter instances as proxy to avoid Twitter API costs\"\"\"\n    \n    NITTER_INSTANCES = [\n        'https://nitter.net',\n        'https://nitter.it',\n        'https://nitter.42l.fr'\n    ]\n    \n    def __init__(self):\n        self.current_instance = 0\n    \n    def scrape_user_tweets(self, username, max_tweets=100):\n        \"\"\"Scrape recent tweets from a user\"\"\"\n        instance = self.NITTER_INSTANCES[self.current_instance]\n        url = f'{instance}/{username}'\n        \n        response = requests.get(url, headers={\n            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'\n        })\n        \n        if response.status_code == 429:\n            # Rotate to next Nitter instance\n            self.rotate_instance()\n            return self.scrape_user_tweets(username, max_tweets)\n        \n        soup = BeautifulSoup(response.content, 'html.parser')\n        \n        tweets = []\n        tweet_elements = soup.select('div.timeline-item')[:max_tweets]\n        \n        for elem in tweet_elements:\n            tweet = {\n                'text': self.extract_tweet_text(elem),\n                'timestamp': self.extract_timestamp(elem),\n                'likes': self.extract_stat(elem, 'likes'),\n                'retweets': self.extract_stat(elem, 'retweets'),\n                'replies': self.extract_stat(elem, 'replies'),\n                'tweet_url': self.extract_tweet_url(elem)\n            }\n            tweets.append(tweet)\n        \n        return tweets\n    \n    def rotate_instance(self):\n        self.current_instance = (self.current_instance + 1) % len(self.NITTER_INSTANCES)\n        time.sleep(1)\n```",
+    "dom_selectors": {
+      "tweet_container": "div.timeline-item",
+      "tweet_text": "div.tweet-content",
+      "timestamp": "span.tweet-date a",
+      "likes": "span.icon-heart + span",
+      "retweets": "span.icon-retweet + span"
+    },
+    "anti_detection": [
+      "Use Nitter instances (Twitter frontends) instead of direct scraping",
+      "Rotate between multiple Nitter instances",
+      "For official Twitter: use authenticated API with bearer tokens",
+      "Browser automation (Puppeteer) for JavaScript-heavy pages"
+    ],
+    "pricing_model": "$0.05 per 100 tweets scraped"
+  },
+  {
+    "id": "scraper_004",
+    "pattern_name": "Amazon Product Data Scraper",
+    "use_case": "Extract product info, reviews, pricing from Amazon",
+    "difficulty": "Hard",
+    "rate_limits": "Very strict - requires proxies and careful anti-detection",
+    "code_template": "```python\nimport requests\nfrom bs4 import BeautifulSoup\nimport random\nimport time\nfrom urllib.parse import urljoin\n\nclass AmazonScraper:\n    BASE_URL = 'https://www.amazon.com'\n    \n    def __init__(self, proxy_provider):\n        self.proxy_provider = proxy_provider\n        self.session = requests.Session()\n    \n    def scrape_product(self, asin):\n        \"\"\"Scrape product details for an ASIN\"\"\"\n        url = f'{self.BASE_URL}/dp/{asin}'\n        \n        headers = self.get_headers()\n        proxy = self.proxy_provider.get_residential_proxy()\n        \n        response = self.session.get(\n            url,\n            headers=headers,\n            proxies=proxy,\n            timeout=15\n        )\n        \n        if 'Robot Check' in response.text:\n            # Detected as bot, retry with different proxy\n            time.sleep(random.uniform(5, 10))\n            return self.scrape_product(asin)\n        \n        soup = BeautifulSoup(response.content, 'html.parser')\n        \n        product_data = {\n            'asin': asin,\n            'title': self.extract_title(soup),\n            'price': self.extract_price(soup),\n            'rating': self.extract_rating(soup),\n            'review_count': self.extract_review_count(soup),\n            'availability': self.extract_availability(soup),\n            'images': self.extract_images(soup),\n            'bullets': self.extract_bullets(soup),\n            'description': self.extract_description(soup),\n            'variants': self.extract_variants(soup)\n        }\n        \n        # Respectful rate limiting\n        time.sleep(random.uniform(3, 7))\n        \n        return product_data\n    \n    def get_headers(self):\n        return {\n            'User-Agent': random.choice([\n                'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36',\n                'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36',\n                'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36'\n            ]),\n            'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',\n            'Accept-Language': 'en-US,en;q=0.9',\n            'Accept-Encoding': 'gzip, deflate, br',\n            'DNT': '1',\n            'Connection': 'keep-alive',\n            'Upgrade-Insecure-Requests': '1'\n        }\n    \n    def extract_price(self, soup):\n        price_elem = soup.select_one('span.a-price span.a-offscreen')\n        if price_elem:\n            return price_elem.text.strip()\n        return None\n    \n    def extract_rating(self, soup):\n        rating_elem = soup.select_one('span.a-icon-alt')\n        if rating_elem:\n            rating_text = rating_elem.text.strip()\n            return float(rating_text.split()[0])\n        return None\n```",
+    "dom_selectors": {
+      "title": "span#productTitle",
+      "price": "span.a-price span.a-offscreen",
+      "rating": "span.a-icon-alt",
+      "review_count": "span#acrCustomerReviewText",
+      "availability": "div#availability span",
+      "bullets": "ul.a-unordered-list.a-vertical li span",
+      "description": "div#productDescription"
+    },
+    "anti_detection": [
+      "MUST use residential proxies (SmartProxy, Bright Data, Oxylabs)",
+      "Rotate user agents from real browsers",
+      "Add cookies from real Amazon sessions",
+      "Random delays 3-7 seconds between requests",
+      "Mimic realistic browsing patterns (view category pages first)",
+      "Use headless browser (Puppeteer/Playwright) for JS rendering",
+      "Set up AWS Lambda in different regions to rotate IPs",
+      "Consider Amazon Product Advertising API as alternative ($$$)"
+    ],
+    "pricing_model": "$0.50 per product scraped (due to proxy costs)"
+  },
+  {
+    "id": "scraper_005",
+    "pattern_name": "Google Maps Business Scraper",
+    "use_case": "Extract business listings, reviews, contact info from Google Maps",
+    "difficulty": "Medium-Hard",
+    "rate_limits": "Moderate - use Playwright for better success",
+    "code_template": "```python\nfrom playwright.async_api import async_playwright\nimport asyncio\nimport json\n\nclass GoogleMapsScraper:\n    async def scrape_businesses(self, search_query, location, max_results=100):\n        async with async_playwright() as p:\n            browser = await p.chromium.launch(headless=True)\n            page = await browser.new_page()\n            \n            # Navigate to Google Maps\n            maps_url = f'https://www.google.com/maps/search/{search_query}+{location}'\n            await page.goto(maps_url)\n            \n            # Wait for results to load\n            await page.wait_for_selector('div[role=\"article\"]')\n            \n            # Scroll to load more results\n            await self.scroll_results(page, max_results)\n            \n            # Extract business data\n            businesses = await page.evaluate('''\n                () => {\n                    const results = [];\n                    const articles = document.querySelectorAll('div[role=\"article\"]');\n                    \n                    articles.forEach(article => {\n                        const nameElem = article.querySelector('div.qBF1Pd');\n                        const ratingElem = article.querySelector('span.MW4etd');\n                        const addressElem = article.querySelector('div.W4Efsd:nth-of-type(2)');\n                        const categoryElem = article.querySelector('div.W4Efsd:nth-of-type(1)');\n                        \n                        results.push({\n                            name: nameElem ? nameElem.textContent : null,\n                            rating: ratingElem ? parseFloat(ratingElem.textContent) : null,\n                            address: addressElem ? addressElem.textContent : null,\n                            category: categoryElem ? categoryElem.textContent : null\n                        });\n                    });\n                    \n                    return results;\n                }\n            ''')\n            \n            await browser.close()\n            return businesses\n    \n    async def scroll_results(self, page, max_results):\n        \"\"\"Scroll the results panel to load more businesses\"\"\"\n        last_height = 0\n        while True:\n            # Scroll down in the results panel\n            await page.evaluate('''\n                document.querySelector('div[role=\"feed\"]').scrollBy(0, 1000)\n            ''')\n            \n            await asyncio.sleep(2)\n            \n            # Check if we've loaded enough results\n            count = await page.locator('div[role=\"article\"]').count()\n            if count >= max_results:\n                break\n            \n            # Check if we've reached the bottom\n            new_height = await page.evaluate('''\n                document.querySelector('div[role=\"feed\"]').scrollHeight\n            ''')\n            \n            if new_height == last_height:\n                break\n            \n            last_height = new_height\n```",
+    "pricing_model": "$0.10 per business scraped"
+  }
+]

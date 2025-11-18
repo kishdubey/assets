@@ -1,0 +1,363 @@
+[
+  {
+    "id": "spec_001",
+    "product_name": "AI Code Review Assistant",
+    "category": "Developer Tools",
+    "target_user": "Software engineering teams (5-50 developers)",
+    "problem_statement": "Code reviews are time-consuming (2-4 hours/week per developer), inconsistent across reviewers, and often miss subtle bugs or security issues. Junior developers don't get enough feedback, and senior developers are bottlenecked reviewing.",
+    "solution_overview": "AI-powered code review tool that automatically reviews PRs for bugs, security vulnerabilities, code style, best practices, and provides inline suggestions. Integrates with GitHub/GitLab.",
+    "core_features": [
+      {
+        "feature": "Automatic PR Analysis",
+        "description": "When PR is created, AI scans all changed files and comments on issues",
+        "priority": "P0",
+        "user_story": "As a developer, I want automatic feedback on my PRs so I can fix issues before human review",
+        "acceptance_criteria": [
+          "AI comments within 60 seconds of PR creation",
+          "Identifies at least 80% of issues that human reviewers would catch",
+          "Provides specific line-by-line comments with fix suggestions"
+        ],
+        "technical_notes": "Use GPT-4 for code analysis, maintain context window of entire PR (up to 10K lines). Rate limit: 100 PRs/hour per workspace."
+      },
+      {
+        "feature": "Security Vulnerability Detection",
+        "description": "Scan for OWASP Top 10, SQL injection, XSS, hardcoded secrets, etc.",
+        "priority": "P0",
+        "user_story": "As a security-conscious team, I want to catch security vulnerabilities before they reach production",
+        "acceptance_criteria": [
+          "Detect all OWASP Top 10 vulnerability patterns",
+          "Flag hardcoded API keys, passwords, tokens",
+          "Provide severity ratings (critical, high, medium, low)"
+        ],
+        "technical_notes": "Combine static analysis tools (Semgrep, Bandit) with LLM analysis for context-aware detection"
+      },
+      {
+        "feature": "Code Style & Best Practices",
+        "description": "Check for language-specific best practices, naming conventions, code organization",
+        "priority": "P1",
+        "user_story": "As a tech lead, I want consistent code style across the team without micromanaging",
+        "acceptance_criteria": [
+          "Support TypeScript, Python, Go, Java, Ruby",
+          "Customizable style rules per repository",
+          "Learn from accepted/rejected suggestions over time"
+        ],
+        "technical_notes": "Use language-specific linters + LLM for subjective best practices. Store team preferences in .aicodereview config file"
+      },
+      {
+        "feature": "Suggested Fixes",
+        "description": "Not just identify issues, but suggest specific code changes",
+        "priority": "P0",
+        "user_story": "As a developer, I want one-click fixes for issues so I don't have to research solutions",
+        "acceptance_criteria": [
+          "Provide code snippets for 70%+ of identified issues",
+          "Allow applying suggestions with one click",
+          "Suggestions should be syntactically correct and contextually appropriate"
+        ],
+        "technical_notes": "Generate fix suggestions using GPT-4, validate syntax before presenting"
+      },
+      {
+        "feature": "Team Learning",
+        "description": "AI learns from team's accepted/rejected suggestions to improve over time",
+        "priority": "P1",
+        "user_story": "As a team, I want the AI to learn our preferences so suggestions get more relevant over time",
+        "acceptance_criteria": [
+          "Track which suggestions are accepted vs rejected",
+          "Improve suggestion relevance by 20% after 100 PRs",
+          "Allow manual feedback on suggestions"
+        ],
+        "technical_notes": "Store embeddings of accepted/rejected suggestions, use for few-shot prompting"
+      }
+    ],
+    "user_flows": [
+      {
+        "flow_name": "First PR Review",
+        "steps": [
+          "Developer installs GitHub app and connects repository",
+          "Developer creates a new PR",
+          "Within 60s, AI bot comments on PR with analysis",
+          "Developer reviews AI comments, accepts/rejects suggestions",
+          "Developer requests human review after addressing AI feedback",
+          "Human reviewer sees fewer issues, faster review"
+        ]
+      }
+    ],
+    "technical_architecture": {
+      "frontend": "React dashboard for settings and analytics",
+      "backend": "FastAPI (Python) for webhook handling and AI orchestration",
+      "ai_models": "GPT-4 for code understanding, custom fine-tuned model for pattern detection",
+      "integrations": "GitHub API, GitLab API",
+      "infrastructure": "AWS Lambda for webhook processing, RDS for data storage, S3 for code caching"
+    },
+    "success_metrics": {
+      "activation": "Team completes first AI-reviewed PR within 24 hours of install",
+      "engagement": "80% of PRs get AI review",
+      "value": "Reduce time-to-merge by 30%, reduce bugs-in-production by 20%",
+      "retention": "70% of teams still active after 90 days"
+    },
+    "pricing": {
+      "free_tier": "Up to 10 PRs/month",
+      "pro_tier": "$29/developer/month for unlimited PRs",
+      "enterprise_tier": "Custom pricing for 50+ developers, includes SSO, dedicated support"
+    },
+    "roadmap": {
+      "v1_mvp": "Basic PR analysis, security checks, integration with GitHub (3 months)",
+      "v1_5": "Suggested fixes, GitLab support, code style checking (2 months)",
+      "v2": "Team learning, custom rules, analytics dashboard (3 months)",
+      "v3": "IDE integration, real-time suggestions as you code (4 months)"
+    }
+  },
+  {
+    "id": "spec_002",
+    "product_name": "Startup Finance Dashboard",
+    "category": "FinTech / Finance Tools",
+    "target_user": "Startup founders and CFOs (seed to Series B)",
+    "problem_statement": "Founders spend 10+ hours/month creating investor updates and financial reports by manually pulling data from Stripe, bank accounts, cap table tools, and spreadsheets. They often make errors and struggle to tell a compelling financial story.",
+    "solution_overview": "All-in-one financial dashboard that automatically pulls data from financial sources, generates investor-ready reports, tracks metrics, and provides AI-powered insights and narratives.",
+    "core_features": [
+      {
+        "feature": "Unified Financial Dashboard",
+        "description": "Single view of all key metrics: revenue, burn rate, runway, CAC, LTV, cash balance",
+        "priority": "P0",
+        "user_story": "As a founder, I want to see all my key metrics in one place without spreadsheets",
+        "acceptance_criteria": [
+          "Dashboard loads in <2 seconds",
+          "Real-time data from all connected sources",
+          "Customizable metrics and time ranges"
+        ],
+        "technical_notes": "Aggregate data from Stripe, Plaid (bank accounts), QuickBooks, cap table APIs"
+      },
+      {
+        "feature": "Automatic Investor Updates",
+        "description": "Generate monthly investor update emails with metrics, narratives, and charts",
+        "priority": "P0",
+        "user_story": "As a founder, I want to generate investor updates in 10 minutes instead of 3 hours",
+        "acceptance_criteria": [
+          "One-click generation of investor update",
+          "Includes: metrics summary, highlights, lowlights, asks, charts",
+          "AI-generated narrative that tells compelling story",
+          "Customizable templates"
+        ],
+        "technical_notes": "Use GPT-4 to generate narrative based on metrics changes, allow editing before sending"
+      },
+      {
+        "feature": "Runway & Scenario Planning",
+        "description": "Calculate runway and model different scenarios (hiring, revenue growth, fundraising)",
+        "priority": "P0",
+        "user_story": "As a CFO, I want to model different scenarios to understand when we'll run out of money",
+        "acceptance_criteria": [
+          "Automatic runway calculation based on current burn",
+          "Ability to add scenario variables (hire 2 engineers, revenue grows 20%, etc.)",
+          "Visual comparison of scenarios"
+        ],
+        "technical_notes": "Projection engine that extrapolates current trends and applies scenario variables"
+      },
+      {
+        "feature": "Revenue Analytics",
+        "description": "Deep dive into revenue: cohort analysis, MRR movements, churn analysis",
+        "priority": "P1",
+        "user_story": "As a founder, I want to understand which cohorts are performing best and why",
+        "acceptance_criteria": [
+          "Cohort retention charts",
+          "MRR waterfall (new, expansion, contraction, churn)",
+          "Revenue segmentation (by plan, geography, customer size)"
+        ],
+        "technical_notes": "Pull Stripe subscription data, compute cohorts, identify trends"
+      },
+      {
+        "feature": "AI Financial Insights",
+        "description": "AI analyzes metrics and surfaces insights (\"Your churn increased 2x this month - investigate customer X\")",
+        "priority": "P1",
+        "user_story": "As a busy founder, I want AI to tell me what I should pay attention to",
+        "acceptance_criteria": [
+          "At least 3 actionable insights per week",
+          "Insights are specific and actionable",
+          "Ability to dismiss or track insights"
+        ],
+        "technical_notes": "Anomaly detection on time series data, LLM to generate natural language insights"
+      },
+      {
+        "feature": "Cap Table Integration",
+        "description": "Show ownership breakdown, option pool, dilution scenarios",
+        "priority": "P2",
+        "user_story": "As a founder, I want to see how fundraising will dilute my ownership",
+        "acceptance_criteria": [
+          "Import cap table from Carta, Pulley, or spreadsheet",
+          "Model fundraising dilution",
+          "Show fully diluted ownership"
+        ],
+        "technical_notes": "Integrate with Carta/Pulley APIs, parse spreadsheet uploads"
+      }
+    ],
+    "user_flows": [
+      {
+        "flow_name": "Onboarding & First Dashboard",
+        "steps": [
+          "Founder signs up and connects Stripe",
+          "Connects bank account via Plaid",
+          "System ingests last 12 months of data",
+          "Dashboard populates with key metrics",
+          "Founder sets up custom metrics (if needed)",
+          "Receives first weekly digest email"
+        ]
+      },
+      {
+        "flow_name": "Generate Investor Update",
+        "steps": [
+          "Founder clicks 'Generate Investor Update' button",
+          "AI analyzes last 30 days of metrics",
+          "Generates narrative with highlights/lowlights",
+          "Founder reviews and edits narrative",
+          "Adds any custom sections (asks, team updates)",
+          "Sends to investor email list or exports to Notion"
+        ]
+      }
+    ],
+    "technical_architecture": {
+      "frontend": "Next.js + TailwindCSS for dashboard",
+      "backend": "Node.js + PostgreSQL",
+      "data_pipeline": "Python scripts for data ingestion from APIs",
+      "integrations": "Stripe, Plaid, QuickBooks, Carta, Pulley",
+      "ai": "GPT-4 for narrative generation and insights",
+      "infrastructure": "Vercel for frontend, Railway for backend, Supabase for DB"
+    },
+    "success_metrics": {
+      "activation": "Connect at least 1 data source and view dashboard within first session",
+      "engagement": "Log in at least 2x/week to check metrics",
+      "value": "Generate at least 1 investor update per month, save 2+ hours monthly",
+      "retention": "85% 6-month retention"
+    },
+    "pricing": {
+      "free_tier": "One connected account, basic dashboard",
+      "founder_tier": "$49/month - unlimited connections, investor updates, scenario planning",
+      "growth_tier": "$199/month - multi-user, advanced analytics, API access",
+      "enterprise_tier": "$499/month - white-label, custom integrations, dedicated support"
+    },
+    "roadmap": {
+      "v1": "Stripe + Plaid integration, basic dashboard, investor update generation (2 months)",
+      "v1_5": "Runway calculator, scenario planning, AI insights (2 months)",
+      "v2": "Cohort analysis, cap table integration, team collaboration (3 months)",
+      "v3": "Benchmarking against similar startups, fundraising readiness score (3 months)"
+    }
+  },
+  {
+    "id": "spec_003",
+    "product_name": "Customer Interview Analyzer",
+    "category": "Product Management Tools",
+    "target_user": "Product managers, UX researchers, startup founders",
+    "problem_statement": "Product teams do 20-50 customer interviews but struggle to extract insights. Watching recordings, taking notes, and finding patterns takes 3-4x the interview time. Insights get lost, and only the PM who did the interview remembers details.",
+    "solution_overview": "AI tool that transcribes customer interviews, extracts key insights, identifies patterns across interviews, and generates shareable insight reports. Turns 50 hours of analysis into 5 hours.",
+    "core_features": [
+      {
+        "feature": "Automatic Transcription & Recording",
+        "description": "Join Zoom/Meet/Teams calls, record and transcribe automatically",
+        "priority": "P0",
+        "user_story": "As a PM, I want to focus on the conversation without taking notes",
+        "acceptance_criteria": [
+          "Bot joins call when invited",
+          "Real-time transcription with <5% error rate",
+          "Speaker identification",
+          "Works with Zoom, Google Meet, MS Teams"
+        ],
+        "technical_notes": "Use Recall.ai or Fireflies.ai API for call recording, Deepgram/AssemblyAI for transcription"
+      },
+      {
+        "feature": "AI Insight Extraction",
+        "description": "Automatically extract pain points, feature requests, workarounds, emotional signals",
+        "priority": "P0",
+        "user_story": "As a PM, I want key insights highlighted without reading full transcript",
+        "acceptance_criteria": [
+          "Identify: pain points, desired features, workarounds, objections, positive signals",
+          "Tag insights by topic/theme",
+          "Quote exact customer words for each insight"
+        ],
+        "technical_notes": "Use GPT-4 with structured prompting to extract insights, generate embeddings for clustering"
+      },
+      {
+        "feature": "Pattern Recognition Across Interviews",
+        "description": "Analyze 10-100 interviews to find common themes and patterns",
+        "priority": "P0",
+        "user_story": "As a PM, I want to see which pain points are mentioned most frequently across all interviews",
+        "acceptance_criteria": [
+          "Group similar insights together",
+          "Rank patterns by frequency",
+          "Show trend over time (are mentions increasing?)",
+          "Filter by customer segment"
+        ],
+        "technical_notes": "Use embeddings similarity to cluster insights, present in sortable/filterable table"
+      },
+      {
+        "feature": "Insight Reports",
+        "description": "Generate shareable reports with key findings, quotes, and recommendations",
+        "priority": "P1",
+        "user_story": "As a PM, I want to share findings with my team and stakeholders",
+        "acceptance_criteria": [
+          "One-click report generation",
+          "Include: top themes, key quotes, customer sentiment, recommended actions",
+          "Export to PDF, Notion, or shareable link"
+        ],
+        "technical_notes": "Use LLM to generate executive summary and recommendations based on insights"
+      },
+      {
+        "feature": "Search & Ask Questions",
+        "description": "Natural language search across all interviews (\"What did customers say about pricing?\")",
+        "priority": "P1",
+        "user_story": "As a PM, I want to quickly find what customers said about a specific topic",
+        "acceptance_criteria": [
+          "Search returns relevant quotes and insights",
+          "Works across all interviews in workspace",
+          "Results ranked by relevance"
+        ],
+        "technical_notes": "Vector search using embeddings, re-rank with LLM"
+      },
+      {
+        "feature": "Collaboration & Highlights",
+        "description": "Team members can highlight quotes, add comments, tag colleagues",
+        "priority": "P2",
+        "user_story": "As a team, we want to collaborate on interview insights",
+        "acceptance_criteria": [
+          "Anyone in workspace can view transcripts",
+          "Highlight quotes and add comments",
+          "Tag team members (@mention)"
+        ],
+        "technical_notes": "Standard collaborative editing features, websockets for real-time updates"
+      }
+    ],
+    "user_flows": [
+      {
+        "flow_name": "First Interview Recording",
+        "steps": [
+          "PM schedules customer interview in Google Calendar",
+          "PM invites interview bot to calendar event",
+          "Bot joins Zoom call, starts recording",
+          "After call ends, transcript appears in dashboard within 5 minutes",
+          "AI extracts insights automatically",
+          "PM reviews insights, adds context if needed"
+        ]
+      }
+    ],
+    "technical_architecture": {
+      "frontend": "React (Vite) + TailwindCSS",
+      "backend": "FastAPI (Python)",
+      "database": "PostgreSQL for structured data, Pinecone for vector embeddings",
+      "integrations": "Recall.ai (recording), Deepgram (transcription), OpenAI (insights)",
+      "infrastructure": "Vercel (frontend), Render (backend), Supabase (database)"
+    },
+    "success_metrics": {
+      "activation": "Record and analyze first interview within 7 days",
+      "engagement": "Upload/record at least 2 interviews per month",
+      "value": "Reduce analysis time from 4 hours to 30 minutes per interview",
+      "retention": "75% retention after 3 months"
+    },
+    "pricing": {
+      "starter": "$49/month - 10 interviews/month, 1 user",
+      "team": "$149/month - 50 interviews/month, 5 users, collaboration",
+      "enterprise": "$499/month - unlimited interviews, unlimited users, API access, custom integrations"
+    },
+    "roadmap": {
+      "v1": "Recording, transcription, basic insight extraction (2 months)",
+      "v1_5": "Pattern recognition, search (2 months)",
+      "v2": "Reports, collaboration features (2 months)",
+      "v3": "Integration with product roadmap tools (Jira, Linear, Productboard) (3 months)"
+    }
+  }
+]

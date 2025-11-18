@@ -1,0 +1,92 @@
+[
+  {
+    "id": "faq_001",
+    "category": "Market & Competition",
+    "question": "How is your solution different from existing observability tools like Datadog or New Relic?",
+    "answer": "Traditional observability tools focus on infrastructure and application performance metrics (CPU, memory, latency). They don't understand ML model behavior. We specifically track model drift, feature importance changes, prediction confidence patterns, and data quality issues that cause ML models to degrade. Our tool integrates with their stack but solves a different problem - ML-specific observability.",
+    "stage": "Seed",
+    "investor_type": "VC",
+    "complexity": "medium"
+  },
+  {
+    "id": "faq_002",
+    "category": "Business Model",
+    "question": "Why usage-based pricing instead of seat-based SaaS pricing?",
+    "answer": "ML teams scale prediction volume exponentially (10x-100x) as they move from testing to production, but team size stays relatively flat. Usage-based pricing aligns with customer value - they pay more as they get more value from monitoring more predictions. Our data shows customers are willing to pay 3-5x more under usage pricing vs seats, and it creates better expansion revenue dynamics (140% net retention vs typical 110% for seat-based).",
+    "stage": "Seed",
+    "investor_type": "VC",
+    "complexity": "high"
+  },
+  {
+    "id": "faq_003",
+    "category": "Go-to-Market",
+    "question": "What's your customer acquisition strategy?",
+    "answer": "We use a developer-first, bottom-up GTM motion: (1) Open source SDK (17K GitHub stars in 8 months) drives awareness, (2) Self-serve free tier converts developers to paid ($99/mo), (3) Expansion to team plans ($2.5K/mo) happens when they go to production, (4) Enterprise sales for companies monitoring 10M+ predictions/month. CAC is $850 for SMB, $12K for enterprise. We're seeing 40% of free users convert to paid within 90 days.",
+    "stage": "Series A",
+    "investor_type": "Growth VC",
+    "complexity": "high"
+  },
+  {
+    "id": "faq_004",
+    "category": "Team & Hiring",
+    "question": "What are your top 3 hiring priorities in the next 12 months?",
+    "answer": "1) VP of Engineering - we need someone who's scaled ML infrastructure teams from 5 to 50+ engineers to build out our platform for enterprise scale. 2) Head of Sales - looking for someone from the observability/devtools space with $2M-$10M quota carrying experience. 3) Developer Advocate - need a technical storyteller who can drive community growth and convert OSS users to paid. Combined, these hires will cost ~$650K in year 1 and unlock our next growth phase.",
+    "stage": "Series A",
+    "investor_type": "VC",
+    "complexity": "medium"
+  },
+  {
+    "id": "faq_005",
+    "category": "Financials",
+    "question": "What's your burn rate and runway?",
+    "answer": "Current burn: $85K/month. With $2.1M ARR growing at 25% QoQ and 85% gross margins, we're generating $150K/month in gross profit. Net burn is therefore $85K - ($2.1M * 0.85 / 12) = $85K - $149K = profitable on a gross margin basis. However, we're investing $85K/month in growth (mostly eng + sales). We have $1.4M in the bank, giving us 16 months of runway at current burn. The Series A will extend runway to 24+ months and accelerate growth investments.",
+    "stage": "Series A",
+    "investor_type": "VC",
+    "complexity": "high"
+  },
+  {
+    "id": "faq_006",
+    "category": "Product & Technology",
+    "question": "What's your technical moat? Why can't a larger competitor replicate this?",
+    "answer": "Our moat is proprietary ML training data and domain expertise: (1) We've processed 500B+ ML predictions across 40+ model types, giving us unique training data for our anomaly detection algorithms. (2) Our founding team has 25+ combined years building ML observability at Google and Meta - we know the edge cases. (3) We have 18 months of integration work with every major ML framework (TensorFlow, PyTorch, scikit-learn, XGBoost) that took deep technical understanding. A competitor would need 12-18 months just to reach feature parity, by which time we'll have 10x more training data.",
+    "stage": "Seed",
+    "investor_type": "Technical VC",
+    "complexity": "high"
+  },
+  {
+    "id": "faq_007",
+    "category": "Market Validation",
+    "question": "How do you know companies will pay for this? What validation do you have?",
+    "answer": "Multiple validation signals: (1) 3 paying customers at $2.5K/month each before we even launched publicly, (2) 15 design partners told us they currently use 4-5 internal engineers ($800K/year) to build custom monitoring - huge willingness to pay, (3) We surveyed 200 ML engineers - 73% said 'model monitoring in production' was a top-3 pain point, (4) Public company earnings calls: Datadog mentioned 'ML observability' 12 times last quarter - the category is being validated by market leaders.",
+    "stage": "Pre-seed",
+    "investor_type": "Angel/Pre-seed VC",
+    "complexity": "medium"
+  },
+  {
+    "id": "faq_008",
+    "category": "Risks",
+    "question": "What keeps you up at night? What are your biggest risks?",
+    "answer": "Three main risks: (1) Market timing - if ML adoption slows, our market shrinks. Mitigation: ML is growing 40%+ annually, we're betting on a long-term trend. (2) Enterprise sales cycle - if it takes 12+ months to close enterprise deals, we'll burn cash. Mitigation: bottom-up adoption means champions are already using the product before procurement. (3) Competitor with more resources - if Datadog decides to build this, they have distribution. Mitigation: we're moving fast, building deep technical moat, and enterprise ML teams prefer best-of-breed tools.",
+    "stage": "Series A",
+    "investor_type": "VC",
+    "complexity": "high"
+  },
+  {
+    "id": "faq_009",
+    "category": "Vision & Strategy",
+    "question": "What's your 5-year vision? Where does this company go?",
+    "answer": "Year 1-2: Become the standard for ML model monitoring (current stage). Year 2-3: Expand to full MLOps platform - add model versioning, experiment tracking, feature store. Year 3-5: Build the 'operating system for AI applications' - enable teams to deploy, monitor, and optimize AI systems end-to-end. The end state is owning the entire AI production workflow, similar to how GitLab owns the DevOps workflow. TAM expands from $12B (observability) to $50B+ (full MLOps). We'll be the infrastructure layer for the AI economy.",
+    "stage": "Seed",
+    "investor_type": "VC",
+    "complexity": "medium"
+  },
+  {
+    "id": "faq_010",
+    "category": "Exit & Returns",
+    "question": "What type of exit are you targeting? What's the returns potential?",
+    "answer": "We're building for a $1B+ outcome through IPO or strategic acquisition. Comparable exits: Datadog IPO at $10B (now $35B market cap), New Relic acquired for $6.5B, SignalFx acquired by Splunk for $1B, Lightstep acquired by ServiceNow. The observability market supports large outcomes. With $12B TAM and assuming we capture 5% market share at peak, that's $600M ARR at 90% gross margins. Apply a 10x revenue multiple = $6B valuation. For investors at our current $12M post-money valuation, that's a 500x return potential.",
+    "stage": "Seed",
+    "investor_type": "VC",
+    "complexity": "high"
+  }
+]

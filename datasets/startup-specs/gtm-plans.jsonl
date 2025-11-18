@@ -1,0 +1,430 @@
+[
+  {
+    "id": "gtm_001",
+    "product": "AI Code Review Assistant",
+    "target_market": {
+      "primary_segment": "Tech companies with 10-100 engineers",
+      "secondary_segment": "Open source projects, agencies",
+      "tam": "$2.8B (developer tools market)",
+      "sam": "$400M (code quality and security tools)",
+      "som": "$40M (AI-powered code review, first 3 years)"
+    },
+    "icp": {
+      "company_size": "10-100 engineers",
+      "industry": "SaaS, FinTech, eCommerce",
+      "tech_stack": "Modern web development (TypeScript, Python, React, Node.js)",
+      "pain_points": [
+        "Code review bottlenecks slowing development",
+        "Junior developers not getting enough feedback",
+        "Security vulnerabilities slipping through"
+      ],
+      "buying_triggers": [
+        "Security incident",
+        "Failed audit",
+        "Hiring junior developers",
+        "Scaling engineering team rapidly"
+      ]
+    },
+    "personas": [
+      {
+        "role": "Engineering Manager / VP Engineering",
+        "is_decision_maker": true,
+        "pain_points": [
+          "Code reviews blocking PRs for 24+ hours",
+          "Inconsistent code quality across team",
+          "Senior engineers spending too much time reviewing"
+        ],
+        "goals": [
+          "Increase development velocity",
+          "Improve code quality",
+          "Scale team without sacrificing quality"
+        ],
+        "objections": [
+          "\"Will AI miss important context?\"",
+          "\"How do we trust AI's recommendations?\"",
+          "\"Will developers become dependent on AI?\""
+        ]
+      },
+      {
+        "role": "Senior/Staff Engineer",
+        "is_decision_maker": false,
+        "is_influencer": true,
+        "pain_points": [
+          "Spending 5-10 hours/week on code reviews",
+          "Repetitive feedback on same issues",
+          "Context switching between coding and reviewing"
+        ],
+        "goals": [
+          "Focus on high-value architecture decisions",
+          "Spend more time coding",
+          "Help junior developers level up faster"
+        ],
+        "objections": [
+          "\"AI can't understand complex business logic\"",
+          "\"Tools like this create noise\"",
+          "\"I prefer to review code myself\""
+        ]
+      },
+      {
+        "role": "CISO / Security Lead",
+        "is_decision_maker": true,
+        "pain_points": [
+          "Security vulnerabilities found in production",
+          "Manual security reviews don't scale",
+          "Developers don't think about security"
+        ],
+        "goals": [
+          "Shift security left (catch issues in dev)",
+          "Educate developers on secure coding",
+          "Reduce security incidents"
+        ],
+        "objections": [
+          "\"How accurate is security detection?\"",
+          "\"Does this replace our security tools?\"",
+          "\"Can we customize security rules?\""
+        ]
+      }
+    ],
+    "positioning": {
+      "tagline": "AI code review that catches bugs and security issues before your team does",
+      "value_props": [
+        "Save 5+ hours/week per senior engineer on code reviews",
+        "Catch security vulnerabilities before they reach production",
+        "Give junior developers instant, consistent feedback",
+        "Speed up PR merge time by 50%"
+      ],
+      "differentiation": [
+        "We focus on PRs (not IDE), where code review happens",
+        "Security-first approach (not just style checking)",
+        "Team learning - AI adapts to your coding patterns",
+        "Integrates with existing workflow (GitHub/GitLab)"
+      ]
+    },
+    "channels": [
+      {
+        "channel": "Product-Led Growth (PLG)",
+        "priority": 1,
+        "tactics": [
+          "Free tier: 10 PRs/month per repository",
+          "GitHub Marketplace listing",
+          "Self-serve signup with credit card",
+          "In-product upgrade prompts when hitting limits"
+        ],
+        "target_cac": "$200",
+        "expected_contribution": "60% of customers"
+      },
+      {
+        "channel": "Developer Content Marketing",
+        "priority": 1,
+        "tactics": [
+          "Technical blog posts on security vulnerabilities, code quality",
+          "Open source contributions and sponsorships",
+          "Engineering podcast sponsorships (Changelog, SE Daily)",
+          "GitHub repo with security best practices"
+        ],
+        "target_cac": "$150",
+        "expected_contribution": "25% of customers"
+      },
+      {
+        "channel": "Community & Social",
+        "priority": 2,
+        "tactics": [
+          "Developer Twitter/X presence (daily tips, case studies)",
+          "Dev.to, Hashnode blog cross-posting",
+          "Participate in r/programming, r/webdev",
+          "Host webinars on secure coding practices"
+        ],
+        "target_cac": "$100",
+        "expected_contribution": "10% of customers"
+      },
+      {
+        "channel": "Outbound Sales (Enterprise)",
+        "priority": 3,
+        "tactics": [
+          "Target companies with 100+ engineers on LinkedIn",
+          "Personalized outreach from founders",
+          "Offer free security audit of 10 recent PRs",
+          "Pilot programs with engineering leaders"
+        ],
+        "target_cac": "$3,000",
+        "expected_contribution": "5% of customers, 40% of revenue"
+      }
+    ],
+    "launch_strategy": {
+      "pre_launch": [
+        "Week -8: Private beta with 10 design partner companies",
+        "Week -6: Iterate based on beta feedback",
+        "Week -4: Create launch assets (demo video, landing page, docs)",
+        "Week -2: Seed Product Hunt, Hacker News with beta users",
+        "Week -1: Press outreach to TechCrunch, VentureBeat, dev publications"
+      ],
+      "launch_week": [
+        "Day 1: Product Hunt launch (aim for #1)",
+        "Day 2: Hacker News Show HN post",
+        "Day 3: Publish 'State of Code Review 2024' research report",
+        "Day 4: Post on r/programming, r/webdev, r/javascript",
+        "Day 5: Founder posts on Twitter/LinkedIn with launch story"
+      ],
+      "post_launch": [
+        "Week 1-2: Respond to all comments, collect feedback",
+        "Week 3-4: Publish case studies from beta users",
+        "Month 2: Launch GitHub Marketplace listing",
+        "Month 3: First paid webinar on secure coding"
+      ]
+    },
+    "growth_loops": [
+      {
+        "loop": "GitHub Comments Loop",
+        "description": "Every AI comment on public GitHub repos includes 'Powered by [Product]' attribution",
+        "virality": "Developers see AI comments, get curious, click link, sign up"
+      },
+      {
+        "loop": "Team Expansion Loop",
+        "description": "One developer installs on their repo, teammates see value, install on their repos",
+        "virality": "Within-company viral expansion"
+      },
+      {
+        "loop": "Content Flywheel",
+        "description": "Aggregate insights from code reviews → publish anonymized data on common bugs → SEO traffic → signups",
+        "virality": "Data-driven content attracts developers searching for solutions"
+      }
+    ],
+    "metrics_targets": {
+      "month_3": {
+        "signups": 500,
+        "activated_teams": 100,
+        "paying_customers": 20,
+        "mrr": "$3,000"
+      },
+      "month_6": {
+        "signups": "2,000",
+        "activated_teams": 400,
+        "paying_customers": 100,
+        "mrr": "$15,000"
+      },
+      "month_12": {
+        "signups": "8,000",
+        "activated_teams": "2,000",
+        "paying_customers": 500,
+        "mrr": "$80,000"
+      }
+    },
+    "budget_allocation": {
+      "year_1_total": "$150K",
+      "breakdown": {
+        "content_marketing": "$40K (writers, SEO tools, design)",
+        "paid_acquisition": "$30K (podcast sponsorships, dev tool ads)",
+        "product_led_growth": "$25K (infrastructure for free tier)",
+        "community": "$20K (events, sponsorships, swag)",
+        "sales_tools": "$15K (CRM, outreach tools, automation)",
+        "brand_creative": "$20K (video production, design, website)"
+      }
+    }
+  },
+  {
+    "id": "gtm_002",
+    "product": "Startup Finance Dashboard",
+    "target_market": {
+      "primary_segment": "Pre-seed to Series B startups",
+      "secondary_segment": "Indie hackers and solopreneurs",
+      "tam": "$8B (financial management software)",
+      "sam": "$1.2B (startup-focused finance tools)",
+      "som": "$120M (first 5 years)"
+    },
+    "icp": {
+      "company_stage": "Seed to Series B",
+      "revenue": "$50K - $10M ARR",
+      "team_size": "3-50 employees",
+      "pain_points": [
+        "Spending hours creating investor updates",
+        "Lack of visibility into key metrics",
+        "Data scattered across multiple tools",
+        "Unsure when they'll run out of money"
+      ],
+      "buying_triggers": [
+        "Raised funding (need to report to investors)",
+        "Hiring first finance person",
+        "Preparing for fundraise",
+        "Board member asking for better reporting"
+      ]
+    },
+    "personas": [
+      {
+        "role": "Founder / CEO",
+        "is_decision_maker": true,
+        "pain_points": [
+          "Investor updates take 3-5 hours every month",
+          "Don't have real-time view of runway",
+          "Struggle to tell compelling financial story",
+          "Worried about running out of cash"
+        ],
+        "goals": [
+          "Spend less time on finance, more on product/customers",
+          "Impress investors with professional updates",
+          "Make data-driven decisions",
+          "Avoid running out of money"
+        ],
+        "objections": [
+          "\"I already have spreadsheets\"",
+          "\"This seems expensive for early stage\"",
+          "\"How hard is it to set up?\""
+        ]
+      },
+      {
+        "role": "CFO / Finance Lead",
+        "is_decision_maker": true,
+        "pain_points": [
+          "Manually pulling data from 5+ sources",
+          "Errors in manual calculations",
+          "Creating custom reports for different stakeholders",
+          "No time for strategic finance work"
+        ],
+        "goals": [
+          "Automate reporting and data collection",
+          "Improve accuracy and trust in numbers",
+          "Provide strategic insights, not just reports",
+          "Scale finance ops without hiring"
+        ],
+        "objections": [
+          "\"We need more customization than this offers\"",
+          "\"Our data sources might not be supported\"",
+          "\"I need to control the models and assumptions\""
+        ]
+      }
+    ],
+    "positioning": {
+      "tagline": "The CFO dashboard for startups who don't have a CFO yet",
+      "value_props": [
+        "Create investor updates in 10 minutes (not 3 hours)",
+        "Never be surprised by runway - know exactly when you'll run out of money",
+        "Make better decisions with real-time metrics",
+        "Look professional to investors without hiring a CFO"
+      ],
+      "differentiation": [
+        "Built specifically for startups (not generic accounting software)",
+        "AI-generated narratives (not just charts and numbers)",
+        "Scenario planning built-in",
+        "Beautiful, investor-ready outputs"
+      ]
+    },
+    "channels": [
+      {
+        "channel": "Founder Communities",
+        "priority": 1,
+        "tactics": [
+          "Active presence in YC, Pioneer, OnDeck communities",
+          "Partner with accelerators to offer to portfolio companies",
+          "Sponsor founder meetups and events",
+          "Guest posts on Indie Hackers, Hacker News"
+        ],
+        "target_cac": "$100",
+        "expected_contribution": "40% of customers"
+      },
+      {
+        "channel": "Content Marketing",
+        "priority": 1,
+        "tactics": [
+          "SEO content: 'startup financial metrics', 'how to calculate runway', 'investor update template'",
+          "Free tools: runway calculator, cap table calculator",
+          "Weekly newsletter with startup finance tips",
+          "YouTube videos: 'Finance 101 for founders'"
+        ],
+        "target_cac": "$75",
+        "expected_contribution": "30% of customers"
+      },
+      {
+        "channel": "Investor Referrals",
+        "priority": 2,
+        "tactics": [
+          "Reach out to VCs, offer free tool for their portfolio",
+          "VCs recommend to founders during diligence",
+          "Create 'investor dashboard' view for VCs to track portfolio",
+          "Co-marketing with VC firms"
+        ],
+        "target_cac": "$50",
+        "expected_contribution": "20% of customers"
+      },
+      {
+        "channel": "Integration Partners",
+        "priority": 3,
+        "tactics": [
+          "Partner with Stripe (referral program)",
+          "Partner with Carta, Pulley (cap table tools)",
+          "Listed in integration marketplaces",
+          "Co-webinars with partner tools"
+        ],
+        "target_cac": "$80",
+        "expected_contribution": "10% of customers"
+      }
+    ],
+    "launch_strategy": {
+      "pre_launch": [
+        "Month -3: Beta with 20 YC companies",
+        "Month -2: Iterate based on feedback, build investor update templates",
+        "Month -1: Create case studies, demo videos, launch assets",
+        "Week -2: Seed launch on founder Twitter/LinkedIn",
+        "Week -1: Reach out to finance/startup press"
+      ],
+      "launch_week": [
+        "Monday: Launch on Product Hunt",
+        "Tuesday: Post in YC, Pioneer, OnDeck communities",
+        "Wednesday: Publish 'Ultimate Guide to Startup Finance Metrics'",
+        "Thursday: Twitter thread from founder on building the product",
+        "Friday: Hacker News Show HN post"
+      ],
+      "post_launch": [
+        "Week 2: Follow up with beta users for testimonials",
+        "Week 3-4: Reach out to VCs for partnership discussions",
+        "Month 2: Launch free runway calculator tool for SEO",
+        "Month 3: First cohort-based course on 'Finance for non-financial founders'"
+      ]
+    },
+    "growth_loops": [
+      {
+        "loop": "Investor Update Sharing Loop",
+        "description": "Founders send investor updates created with tool → investors see branding → recommend to other portfolio companies",
+        "virality": "Investor network effects"
+      },
+      {
+        "loop": "Finance Content Flywheel",
+        "description": "Publish finance guides → rank on SEO → signups → learn from user data → create better content",
+        "virality": "Content compounds over time"
+      },
+      {
+        "loop": "Free Tool Acquisition",
+        "description": "Free runway calculator → collect email → nurture sequence → convert to paid product",
+        "virality": "Lead magnet funnel"
+      }
+    ],
+    "metrics_targets": {
+      "month_3": {
+        "signups": 200,
+        "paying_customers": 30,
+        "mrr": "$2,500",
+        "churn": "<5%"
+      },
+      "month_6": {
+        "signups": 600,
+        "paying_customers": 120,
+        "mrr": "$12,000",
+        "churn": "<5%"
+      },
+      "month_12": {
+        "signups": "2,000",
+        "paying_customers": 450,
+        "mrr": "$45,000",
+        "churn": "<4%"
+      }
+    },
+    "budget_allocation": {
+      "year_1_total": "$80K",
+      "breakdown": {
+        "content_marketing": "$25K (SEO, writers, free tools development)",
+        "community_partnerships": "$20K (accelerator partnerships, event sponsorships)",
+        "paid_acquisition": "$15K (founder-focused ads, podcast sponsorships)",
+        "product_led_growth": "$10K (free tier infrastructure, onboarding optimization)",
+        "brand_design": "$10K (templates, investor update designs, website)"
+      }
+    }
+  }
+]

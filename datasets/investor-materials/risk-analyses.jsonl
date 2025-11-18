@@ -1,0 +1,349 @@
+[
+  {
+    "id": "risk_001",
+    "company": "CloudMetrics AI",
+    "stage": "Seed",
+    "overall_risk_rating": "Medium-High",
+    "risk_categories": [
+      {
+        "category": "Market Risk",
+        "severity": "Medium",
+        "description": "Dependence on continued growth of ML/AI adoption in production environments",
+        "likelihood": "30%",
+        "impact": "High - could reduce TAM by 40-60%",
+        "mitigation": "ML adoption is accelerating (40% CAGR), multiple secular trends driving adoption (AI-first companies, digital transformation, automation)",
+        "monitoring": "Track ML framework downloads, cloud ML service usage, industry reports"
+      },
+      {
+        "category": "Competition Risk",
+        "severity": "High",
+        "description": "Large incumbents (Datadog, New Relic) could build similar functionality and bundle it",
+        "likelihood": "60%",
+        "impact": "High - could commoditize core offering",
+        "mitigation": "Moving fast to build technical moat (proprietary training data), best-of-breed strategy, deep ML expertise incumbents lack",
+        "monitoring": "Track competitor product releases, customer win/loss analysis, feature comparison"
+      },
+      {
+        "category": "Execution Risk",
+        "severity": "Medium-High",
+        "description": "Small team (8 people) needs to execute across product, sales, and customer success",
+        "likelihood": "50%",
+        "impact": "Medium - could slow growth, miss targets",
+        "mitigation": "Hiring experienced operators (VP Eng, Head of Sales), automating where possible, focusing on high-value activities",
+        "monitoring": "Weekly KPI reviews, monthly hiring pipeline updates, quarterly OKR assessments"
+      },
+      {
+        "category": "Technology Risk",
+        "severity": "Medium",
+        "description": "ML model detection algorithms could have false positives/negatives, reducing customer trust",
+        "likelihood": "40%",
+        "impact": "Medium - customer churn, reputation damage",
+        "mitigation": "Extensive testing with design partners, human-in-the-loop validation, transparent confidence scores",
+        "monitoring": "Track false positive rates, customer satisfaction scores, support ticket themes"
+      },
+      {
+        "category": "Customer Concentration Risk",
+        "severity": "Medium",
+        "description": "Top 3 customers represent 60% of revenue - high concentration",
+        "likelihood": "N/A - current state",
+        "impact": "High - loss of one customer would significantly impact finances",
+        "mitigation": "Active customer success management, diversifying customer base, multi-year contracts",
+        "monitoring": "Monthly revenue concentration analysis, customer health scores, contract renewal timelines"
+      },
+      {
+        "category": "Fundraising Risk",
+        "severity": "Low-Medium",
+        "description": "If this round doesn't close, company has 8 months runway",
+        "likelihood": "20%",
+        "impact": "Critical - would need to cut burn or shut down",
+        "mitigation": "Multiple term sheets, path to profitability if needed (cut burn to $40K/mo), bridge financing options",
+        "monitoring": "Monthly burn tracking, investor pipeline management, scenario planning"
+      },
+      {
+        "category": "Regulatory Risk",
+        "severity": "Low",
+        "description": "Potential future AI regulation could impact ML deployment, reducing demand",
+        "likelihood": "30%",
+        "impact": "Medium - could slow ML adoption",
+        "mitigation": "Monitoring regulatory developments, building compliance features, positioning as enabler of responsible AI",
+        "monitoring": "Track AI regulation proposals, engage with policy organizations, customer compliance needs"
+      }
+    ],
+    "key_risk_score": "6.8/10",
+    "investor_recommendation": "Acceptable risk level for seed stage. Key mitigations in place. Primary concerns: competition and customer concentration. Recommend close monitoring of competitive landscape and active customer diversification strategy."
+  },
+  {
+    "id": "risk_002",
+    "company": "ShipFaster",
+    "stage": "Pre-seed",
+    "overall_risk_rating": "High",
+    "risk_categories": [
+      {
+        "category": "Market Risk",
+        "severity": "Medium",
+        "description": "Developer tools market is crowded; risk of low willingness to pay for boilerplate generators",
+        "likelihood": "40%",
+        "impact": "High - could limit TAM and pricing power",
+        "mitigation": "Strong early traction ($34K in 60 days) validates willingness to pay. Positioning as 'time-saver worth 2-3 weeks' justifies pricing",
+        "monitoring": "Track conversion rates, pricing experiment results, competitor pricing changes"
+      },
+      {
+        "category": "Competition Risk",
+        "severity": "High",
+        "description": "Many open-source alternatives and other boilerplate generators exist",
+        "likelihood": "80%",
+        "impact": "Medium - pricing pressure, feature competition",
+        "mitigation": "Best-in-class DX, comprehensive feature set, active community, fast iteration on features",
+        "monitoring": "GitHub stars of competitors, feature comparison matrix, customer feedback"
+      },
+      {
+        "category": "Founder Risk",
+        "severity": "High",
+        "description": "Solo founder with no co-founder - single point of failure",
+        "likelihood": "N/A - current state",
+        "impact": "Critical - illness, burnout, or departure would halt company",
+        "mitigation": "Plans to hire co-founder/Head of Engineering with this raise, documentation of all processes",
+        "monitoring": "Founder health/burnout signals, succession planning, key person insurance"
+      },
+      {
+        "category": "Product Risk",
+        "severity": "Medium",
+        "description": "One-time purchase model limits recurring revenue and customer lifetime value",
+        "likelihood": "N/A - business model choice",
+        "impact": "Medium - harder to build predictable recurring revenue",
+        "mitigation": "Exploring add-on services (hosting, updates, support), potential SaaS tier for teams",
+        "monitoring": "Revenue per customer, repeat purchase rate, add-on revenue"
+      },
+      {
+        "category": "Technology Risk",
+        "severity": "Medium-High",
+        "description": "Generated code quality could have bugs/security issues, damaging reputation",
+        "likelihood": "50%",
+        "impact": "High - negative reviews, refunds, reputation damage",
+        "mitigation": "Extensive testing, security audits, user feedback loop, rapid bug fixes, money-back guarantee",
+        "monitoring": "GitHub issues, refund requests, security vulnerability reports, user satisfaction"
+      },
+      {
+        "category": "Scale Risk",
+        "severity": "Low",
+        "description": "As solo founder, difficult to scale support and feature development simultaneously",
+        "likelihood": "70%",
+        "impact": "Medium - could slow growth, hurt customer satisfaction",
+        "mitigation": "This funding will add 2 engineers + 1 marketer, automating support where possible",
+        "monitoring": "Support ticket volume, response times, feature velocity, founder time allocation"
+      }
+    ],
+    "key_risk_score": "7.2/10",
+    "investor_recommendation": "Higher risk due to solo founder and competitive market, but strong early traction de-risks market fit. Critical: founder must hire co-founder/senior engineer within 6 months. Consider smaller check size or SAFE vs. priced round."
+  },
+  {
+    "id": "risk_003",
+    "company": "DataRoom AI",
+    "stage": "Seed",
+    "overall_risk_rating": "Medium",
+    "risk_categories": [
+      {
+        "category": "Regulatory Risk",
+        "severity": "High",
+        "description": "Handling sensitive legal/financial documents requires strict compliance (SOC 2, GDPR, industry-specific regulations)",
+        "likelihood": "N/A - ongoing requirement",
+        "impact": "Critical - non-compliance could result in customer churn, lawsuits, shutdown",
+        "mitigation": "SOC 2 Type II certified, GDPR compliant, regular security audits, law firm partnerships ensure compliance",
+        "monitoring": "Quarterly compliance audits, customer security questionnaires, regulatory change tracking"
+      },
+      {
+        "category": "Sales Cycle Risk",
+        "severity": "Medium-High",
+        "description": "Enterprise M&A sales cycles are long (6-9 months) and unpredictable",
+        "likelihood": "70%",
+        "impact": "Medium - lumpy revenue, difficult forecasting, cash flow challenges",
+        "mitigation": "Building recurring base subscription ($500/mo) for pipeline management, partnering with law firms for deal flow",
+        "monitoring": "Pipeline coverage ratio, average sales cycle length, win rate trends"
+      },
+      {
+        "category": "Market Risk",
+        "severity": "Medium",
+        "description": "M&A market is cyclical - downturns reduce deal volume significantly",
+        "likelihood": "40%",
+        "impact": "High - could reduce demand by 50%+",
+        "mitigation": "Expanding to other use cases (fundraising data rooms, board reporting), focusing on mid-market deals which are less cyclical",
+        "monitoring": "M&A deal volume trends, customer pipeline by deal type, macro economic indicators"
+      },
+      {
+        "category": "Technology Risk",
+        "severity": "Medium",
+        "description": "AI model could misclassify documents or miss critical risks, leading to liability",
+        "likelihood": "30%",
+        "impact": "Critical - lawsuits, customer loss, reputation damage",
+        "mitigation": "Human review required for all AI outputs, clear disclaimers, E&O insurance ($5M coverage), continuous model improvement",
+        "monitoring": "Error rates, customer feedback, legal review of AI outputs, incident tracking"
+      },
+      {
+        "category": "Competition Risk",
+        "severity": "Medium",
+        "description": "Incumbent VDR providers (Intralinks, Merrill) could add AI features",
+        "likelihood": "60%",
+        "impact": "Medium - pricing pressure, feature parity",
+        "mitigation": "Better AI/ML capabilities, modern UX, faster iteration, law firm partnerships for distribution",
+        "monitoring": "Competitor feature releases, win/loss analysis, customer satisfaction vs. incumbents"
+      },
+      {
+        "category": "Partner Dependence Risk",
+        "severity": "Medium",
+        "description": "2 law firm partnerships drive 70% of leads - high dependence",
+        "likelihood": "N/A - current state",
+        "impact": "High - loss of partnership would significantly reduce pipeline",
+        "mitigation": "Expanding partner network (targeting 10 law firms by end of year), building direct sales channel",
+        "monitoring": "Revenue by source, partner satisfaction, new partnership pipeline"
+      }
+    ],
+    "key_risk_score": "6.5/10",
+    "investor_recommendation": "Moderate risk appropriate for seed stage. Strong team and early traction. Key focus areas: diversify lead sources beyond law firm partnerships, prepare for potential M&A market downturn with alternative use cases."
+  },
+  {
+    "id": "risk_004",
+    "company": "NurseFlow",
+    "stage": "Series A",
+    "overall_risk_rating": "Medium-Low",
+    "risk_categories": [
+      {
+        "category": "Sales Cycle Risk",
+        "severity": "High",
+        "description": "Hospital enterprise sales typically take 12-18 months with complex procurement",
+        "likelihood": "80%",
+        "impact": "High - slow growth, long CAC payback",
+        "mitigation": "Focusing on mid-sized hospitals (faster decisions), offering pilot programs, building champions within nursing departments",
+        "monitoring": "Average sales cycle length by hospital size, pilot-to-paid conversion rate"
+      },
+      {
+        "category": "Healthcare Compliance Risk",
+        "severity": "Medium",
+        "description": "HIPAA compliance required, potential for patient data exposure",
+        "likelihood": "20%",
+        "impact": "Critical - regulatory fines, lawsuits, shutdown",
+        "mitigation": "HIPAA compliant infrastructure, regular audits, BAAs with all customers, minimal patient data storage, security training",
+        "monitoring": "Quarterly HIPAA audits, security incident tracking, compliance checklist reviews"
+      },
+      {
+        "category": "Market Risk",
+        "severity": "Low",
+        "description": "Nurse shortage is worsening, creating strong secular tailwind for scheduling solutions",
+        "likelihood": "10%",
+        "impact": "Low - market dynamics are favorable",
+        "mitigation": "N/A - this is actually a positive market dynamic",
+        "monitoring": "Nursing shortage statistics, hospital budget trends, workforce management spending"
+      },
+      {
+        "category": "Technology Risk",
+        "severity": "Medium",
+        "description": "Scheduling algorithm must balance complex constraints - poor schedules could lead to customer churn",
+        "likelihood": "30%",
+        "impact": "Medium - customer dissatisfaction, churn",
+        "mitigation": "Continuous optimization based on feedback, customer success team to tune algorithms, override capabilities",
+        "monitoring": "Schedule quality metrics, nurse satisfaction scores, customer health scores"
+      },
+      {
+        "category": "Integration Risk",
+        "severity": "Medium-High",
+        "description": "Must integrate with hospital HR/payroll systems - complex, time-consuming",
+        "likelihood": "70%",
+        "impact": "Medium - longer implementation times, delayed revenue recognition",
+        "mitigation": "Pre-built integrations with top 5 HR systems (Workday, ADP, etc.), professional services team for custom integrations",
+        "monitoring": "Average time-to-implementation, integration success rate, customer satisfaction with onboarding"
+      },
+      {
+        "category": "Customer Concentration Risk",
+        "severity": "Low",
+        "description": "18 hospital customers with no single customer >15% of revenue",
+        "likelihood": "N/A - current state is healthy",
+        "impact": "Low - well-diversified customer base",
+        "mitigation": "Continue diversifying across hospital systems and geographies",
+        "monitoring": "Monthly revenue concentration tracking"
+      },
+      {
+        "category": "Economic Risk",
+        "severity": "Medium",
+        "description": "Healthcare budget cuts during recessions could reduce software spending",
+        "likelihood": "40%",
+        "impact": "Medium - slower growth, budget scrutiny",
+        "mitigation": "Strong ROI story (340% average), overtime cost savings are immediate and measurable, targeting 'must-have' vs 'nice-to-have'",
+        "monitoring": "Hospital budget trends, macro indicators, customer budget feedback"
+      }
+    ],
+    "key_risk_score": "5.2/10",
+    "investor_recommendation": "Lower risk profile for Series A. Strong unit economics, proven ROI, favorable market dynamics. Main concerns are sales cycle length and healthcare compliance - both are being managed appropriately."
+  },
+  {
+    "id": "risk_005",
+    "company": "LeadForge",
+    "stage": "Seed",
+    "overall_risk_rating": "Medium-High",
+    "risk_categories": [
+      {
+        "category": "Data Quality Risk",
+        "severity": "High",
+        "description": "Intent data accuracy is critical - poor data quality would cause customer churn",
+        "likelihood": "50%",
+        "impact": "High - customer churn, reputation damage, refunds",
+        "mitigation": "Aggregating 40+ data sources for validation, ML models for accuracy scoring, customer feedback loops, accuracy guarantees",
+        "monitoring": "Data accuracy metrics, customer satisfaction, churn reasons, lead quality scores"
+      },
+      {
+        "category": "Competition Risk",
+        "severity": "High",
+        "description": "Crowded sales intelligence market with well-funded competitors (ZoomInfo, 6sense, Apollo)",
+        "likelihood": "90%",
+        "impact": "High - pricing pressure, customer acquisition challenges",
+        "mitigation": "Real-time data (vs batch), better UX, lower price point, focus on SMB segment underserved by enterprise tools",
+        "monitoring": "Win/loss analysis, competitive feature comparison, customer feedback, pricing trends"
+      },
+      {
+        "category": "Data Source Dependency Risk",
+        "severity": "Medium-High",
+        "description": "Reliant on third-party data providers - pricing changes or access loss could hurt margins",
+        "likelihood": "40%",
+        "impact": "Medium-High - increased costs or feature degradation",
+        "mitigation": "Diversified across 40+ sources (no single source >20%), building proprietary data collection, negotiating long-term contracts",
+        "monitoring": "Data source costs as % of revenue, contract renewal tracking, alternative source evaluation"
+      },
+      {
+        "category": "Market Risk",
+        "severity": "Medium",
+        "description": "Sales tech spending could decline in economic downturn",
+        "likelihood": "35%",
+        "impact": "Medium - slower growth, increased churn",
+        "mitigation": "Clear ROI story, SMB pricing tier accessible during downturns, focusing on efficiency/productivity angle",
+        "monitoring": "Sales tech market trends, customer budget feedback, churn reasons"
+      },
+      {
+        "category": "Churn Risk",
+        "severity": "Medium-High",
+        "description": "3% monthly churn (31% annual) is high for SaaS",
+        "likelihood": "N/A - current state",
+        "impact": "High - limits long-term value, harder to grow efficiently",
+        "mitigation": "Improving onboarding, customer success outreach, product enhancements based on churn feedback, annual contracts",
+        "monitoring": "Monthly churn tracking, cohort retention analysis, churn reason categorization"
+      },
+      {
+        "category": "Technology Risk",
+        "severity": "Medium",
+        "description": "ML models for intent scoring could have biases or inaccuracies",
+        "likelihood": "40%",
+        "impact": "Medium - poor user experience, lost deals",
+        "mitigation": "Continuous model training, human validation, transparency in scoring, customer feedback integration",
+        "monitoring": "Model performance metrics, false positive/negative rates, customer feedback"
+      },
+      {
+        "category": "Privacy/Compliance Risk",
+        "severity": "Medium",
+        "description": "Collecting B2B intent data must comply with GDPR, CCPA, and evolving privacy regulations",
+        "likelihood": "30%",
+        "impact": "Medium-High - regulatory fines, customer loss, reputation damage",
+        "mitigation": "Legal review of data practices, GDPR/CCPA compliance, opt-out mechanisms, transparent privacy policy",
+        "monitoring": "Regulatory changes, privacy complaints, legal compliance audits"
+      }
+    ],
+    "key_risk_score": "7.0/10",
+    "investor_recommendation": "Higher risk due to competitive market and churn issues. However, repeat founder team and early traction are positive. Critical: must reduce churn from 3% to <2% monthly within 12 months. Consider smaller investment until churn improves."
+  }
+]

@@ -1,0 +1,392 @@
+[
+  {
+    "id": "val_001",
+    "company": "CloudMetrics AI",
+    "stage": "Seed",
+    "proposed_valuation": {
+      "pre_money": "$10M",
+      "post_money": "$12M",
+      "raise_amount": "$2M",
+      "equity_offered": "16.7%"
+    },
+    "valuation_methodologies": [
+      {
+        "method": "Comparable Companies (Public)",
+        "description": "Analysis of public observability companies",
+        "comparables": [
+          {
+            "company": "Datadog",
+            "market_cap": "$35B",
+            "revenue": "$2.1B",
+            "revenue_multiple": "16.7x",
+            "growth_rate": "25%"
+          },
+          {
+            "company": "Dynatrace",
+            "market_cap": "$15B",
+            "revenue": "$1.3B",
+            "revenue_multiple": "11.5x",
+            "growth_rate": "20%"
+          }
+        ],
+        "analysis": "Public observability companies trade at 10-17x revenue. Applying seed-stage discount (90-95%) and our ARR of $96K, valuation range: $1M-$1.6M. Too early for this method.",
+        "implied_valuation": "Not applicable at seed stage",
+        "weight": "0%"
+      },
+      {
+        "method": "Comparable Companies (Private)",
+        "description": "Recent seed rounds in ML/observability space",
+        "comparables": [
+          {
+            "company": "Arize AI",
+            "stage": "Seed",
+            "valuation": "$12M post",
+            "arr": "$150K",
+            "metrics": "Similar ML observability positioning, Stanford founders"
+          },
+          {
+            "company": "Galileo Labs",
+            "stage": "Seed",
+            "valuation": "$15M post",
+            "arr": "$200K",
+            "metrics": "LLM observability, ex-Google AI founders"
+          },
+          {
+            "company": "WhyLabs",
+            "stage": "Seed",
+            "valuation": "$8M post",
+            "arr": "$80K",
+            "metrics": "ML monitoring, Amazon AI alumni"
+          }
+        ],
+        "analysis": "Similar companies raising at $8-15M post-money valuations with $80K-$200K ARR. Our $96K ARR and strong team puts us at $10-12M post range.",
+        "implied_valuation": "$10-12M post-money",
+        "weight": "40%"
+      },
+      {
+        "method": "Scorecard Method",
+        "description": "Weighted comparison to average seed valuation ($8M in SF Bay Area)",
+        "factors": [
+          {
+            "factor": "Team",
+            "weight": "30%",
+            "score": "130%",
+            "rationale": "Ex-Google/Meta ML engineers with domain expertise, strong technical background"
+          },
+          {
+            "factor": "Market",
+            "weight": "25%",
+            "score": "140%",
+            "rationale": "Large TAM ($12B), growing 35% annually, secular trend toward ML adoption"
+          },
+          {
+            "factor": "Product",
+            "weight": "15%",
+            "score": "110%",
+            "rationale": "Working product with 15 design partners, clear value prop, good early feedback"
+          },
+          {
+            "factor": "Traction",
+            "weight": "20%",
+            "score": "100%",
+            "rationale": "3 paying customers, $8K MRR, 45% MoM growth - good for seed stage"
+          },
+          {
+            "factor": "Competition",
+            "weight": "10%",
+            "score": "90%",
+            "rationale": "Competitive market with large incumbents, but differentiated positioning"
+          }
+        ],
+        "calculation": "Base: $8M × (0.30×1.30 + 0.25×1.40 + 0.15×1.10 + 0.20×1.00 + 0.10×0.90) = $8M × 1.195 = $9.56M",
+        "implied_valuation": "$9.5M pre-money ($11.5M post)",
+        "weight": "35%"
+      },
+      {
+        "method": "Venture Capital Method",
+        "description": "Work backwards from potential exit valuation",
+        "assumptions": {
+          "exit_valuation": "$500M (acquisition by Datadog, New Relic, etc.)",
+          "time_to_exit": "7 years",
+          "target_return": "20x for seed investors",
+          "terminal_ownership_needed": "5%"
+        },
+        "calculation": "Exit valuation / Target return = $500M / 20 = $25M post-money valuation. However, this assumes no dilution. With typical dilution (3-4 future rounds), seed investors need ~8% now to have 5% at exit. $2M / 0.08 = $25M post-money seems high for seed. Being more conservative with $300M exit: $300M / 20 = $15M post.",
+        "implied_valuation": "$13-15M post-money",
+        "weight": "15%"
+      },
+      {
+        "method": "Risk Factor Summation",
+        "description": "Adjust base valuation for risk factors",
+        "base_valuation": "$10M",
+        "risk_factors": [
+          {"factor": "Management", "adjustment": "+$500K", "rationale": "Strong technical team"},
+          {"factor": "Stage", "adjustment": "-$500K", "rationale": "Very early, only $8K MRR"},
+          {"factor": "Legislation/Political", "adjustment": "$0", "rationale": "No major regulatory risks"},
+          {"factor": "Manufacturing", "adjustment": "$0", "rationale": "Software only"},
+          {"factor": "Sales/Marketing", "adjustment": "-$250K", "rationale": "Unproven GTM at scale"},
+          {"factor": "Funding/Capital", "adjustment": "+$250K", "rationale": "Strong investor interest"},
+          {"factor": "Competition", "adjustment": "-$500K", "rationale": "Large incumbents present"},
+          {"factor": "Technology", "adjustment": "+$500K", "rationale": "Proprietary ML models"},
+          {"factor": "Litigation", "adjustment": "$0", "rationale": "No litigation risks"},
+          {"factor": "International", "adjustment": "$0", "rationale": "US-focused for now"},
+          {"factor": "Reputation", "adjustment": "$0", "rationale": "Building brand"},
+          {"factor": "Lucrative Exit", "adjustment": "+$500K", "rationale": "Clear acquisition targets"}
+        ],
+        "total_adjustment": "+$500K",
+        "implied_valuation": "$10.5M",
+        "weight": "10%"
+      }
+    ],
+    "weighted_valuation": "$11.2M post-money",
+    "valuation_justification": "The $10M pre / $12M post valuation is supported by: (1) Comparable seed rounds in ML observability space ($8-15M range), (2) Strong team with relevant experience, (3) Large addressable market with strong growth, (4) Early customer validation. The valuation is at the midpoint of the range and accounts for execution risk.",
+    "dilution_analysis": {
+      "current_round": "16.7%",
+      "option_pool": "15%",
+      "future_rounds_estimated": "Series A: 20%, Series B: 15%, Series C: 10%",
+      "total_dilution_to_exit": "~52%",
+      "founder_ownership_at_exit": "~25% each (50% total for 2 founders)"
+    },
+    "sensitivity_analysis": [
+      {
+        "scenario": "Upside (45% confidence)",
+        "assumptions": "Reach $500K ARR in 12 months, close marquee customer",
+        "series_a_valuation": "$40-50M post",
+        "series_a_raise": "$10M",
+        "seed_investor_markup": "3.3-4.2x"
+      },
+      {
+        "scenario": "Base (40% confidence)",
+        "assumptions": "Reach $300K ARR in 12 months, steady growth",
+        "series_a_valuation": "$30-35M post",
+        "series_a_raise": "$8M",
+        "seed_investor_markup": "2.5-2.9x"
+      },
+      {
+        "scenario": "Downside (15% confidence)",
+        "assumptions": "Only reach $150K ARR, slow customer acquisition",
+        "series_a_valuation": "$18-22M post or bridge round needed",
+        "series_a_raise": "$5M",
+        "seed_investor_markup": "1.5-1.8x or flat/down round"
+      }
+    ],
+    "benchmark_metrics": {
+      "revenue_multiple": "125x ARR ($12M valuation / $96K ARR)",
+      "comparison": "Typical seed: 50-200x ARR. We're in range for high-growth ML infrastructure.",
+      "price_per_customer": "$4M per paying customer",
+      "comparison": "High, but reflects future customer acquisition potential"
+    }
+  },
+  {
+    "id": "val_002",
+    "company": "ShipFaster",
+    "stage": "Pre-seed",
+    "proposed_valuation": {
+      "pre_money": "$3M",
+      "post_money": "$3.5M",
+      "raise_amount": "$500K",
+      "equity_offered": "14.3%"
+    },
+    "valuation_methodologies": [
+      {
+        "method": "Revenue Multiple",
+        "description": "Based on current revenue run rate",
+        "analysis": "Current revenue: $34K lifetime (60 days). Assuming growth continues at 50% monthly, could reach $200K ARR in 12 months. SaaS companies trade at 5-15x revenue depending on growth. At seed stage, discount heavily. $200K × 5 = $1M is too low. Better to look at total lifetime revenue potential.",
+        "implied_valuation": "$2-4M",
+        "weight": "20%"
+      },
+      {
+        "method": "Comparable Companies",
+        "description": "Similar developer tools with one-time pricing",
+        "comparables": [
+          {
+            "company": "Indie Hackers comparable - $50K revenue",
+            "valuation": "$2-3M (estimated based on revenue multiples)",
+            "model": "One-time payment + templates"
+          },
+          {
+            "company": "SaaS boilerplates (open source)",
+            "valuation": "N/A - most are free/open source",
+            "model": "Freemium or sponsorships"
+          }
+        ],
+        "analysis": "Limited comparables due to unique business model. Most boilerplates are free/OSS. Paid alternatives are small ($1-2M valuations). Our traction ($34K in 60 days) suggests higher valuation is justified.",
+        "implied_valuation": "$3-4M",
+        "weight": "25%"
+      },
+      {
+        "method": "Milestone-Based Valuation",
+        "description": "Valuation based on achieved milestones",
+        "milestones": [
+          {"milestone": "Product launched", "value": "+$500K"},
+          {"milestone": "Product-market fit signals (HN #1, PH #2)", "value": "+$750K"},
+          {"milestone": "127 paying customers", "value": "+$500K"},
+          {"milestone": "$34K revenue in 60 days", "value": "+$750K"},
+          {"milestone": "8.3% conversion rate", "value": "+$250K"},
+          {"milestone": "Experienced founder", "value": "+$500K"}
+        ],
+        "base_valuation": "$1M (idea + team)",
+        "total_milestone_value": "+$3.25M",
+        "implied_valuation": "$4.25M",
+        "weight": "30%"
+      },
+      {
+        "method": "Market Potential",
+        "description": "Based on TAM and potential market capture",
+        "assumptions": {
+          "tam": "$8B indie developer market",
+          "sam": "$500M (developers building SaaS)",
+          "som_target": "$10M (2% of SAM in 5 years)",
+          "revenue_multiple": "5x (conservative for one-time sales)"
+        },
+        "calculation": "$10M revenue × 5x multiple = $50M exit potential. Seed investors need 10-15x return. $50M / 12.5 = $4M valuation.",
+        "implied_valuation": "$3.5-4.5M",
+        "weight": "25%"
+      }
+    ],
+    "weighted_valuation": "$3.6M post-money",
+    "valuation_justification": "The $3M pre / $3.5M post valuation reflects: (1) Strong early traction with $34K revenue in first 60 days, (2) Viral distribution (HN #1, PH #2), (3) Proven founder with previous success, (4) High conversion rate (8.3%) validates product-market fit. Risk factors include solo founder and one-time revenue model, but the funding will address both by hiring team and exploring recurring revenue.",
+    "dilution_analysis": {
+      "current_round": "14.3%",
+      "option_pool": "12%",
+      "future_rounds_estimated": "Seed: 18%, Series A: 20% (if venture path)",
+      "total_dilution_to_exit": "~50% (if raising multiple rounds) or ~26% (if bootstrapped after this round)",
+      "founder_ownership_at_exit": "50% (bootstrap scenario) or 25-30% (venture scenario)"
+    },
+    "sensitivity_analysis": [
+      {
+        "scenario": "Bootstrap to profitability (40% confidence)",
+        "assumptions": "Reach $1M revenue in 24 months, profitable, no future fundraising needed",
+        "exit": "$8-12M acquisition",
+        "investor_return": "2.3-3.4x (good for bootstrap scenario)"
+      },
+      {
+        "scenario": "Transition to SaaS + raise seed (35% confidence)",
+        "assumptions": "Add SaaS tier, reach $500K ARR, raise $2M seed at $10M post",
+        "seed_valuation": "$10M post",
+        "investor_markup": "2.9x"
+      },
+      {
+        "scenario": "Slow growth (25% confidence)",
+        "assumptions": "Revenue plateaus at $250K annually, lifestyle business",
+        "exit": "No exit or small acquisition ($2-3M)",
+        "investor_return": "0.6-0.9x (loss)"
+      }
+    ],
+    "benchmark_metrics": {
+      "revenue_multiple": "Lifetime revenue: $34K, ~100x valuation-to-revenue",
+      "comparison": "High multiple, but reflects growth potential and viral distribution",
+      "customers": "127 customers, $27.5K per customer valuation",
+      "comparison": "Reflects potential to scale to 10K+ customers"
+    }
+  },
+  {
+    "id": "val_003",
+    "company": "DataRoom AI",
+    "stage": "Seed",
+    "proposed_valuation": {
+      "pre_money": "$12M",
+      "post_money": "$15M",
+      "raise_amount": "$3M",
+      "equity_offered": "20%"
+    },
+    "valuation_methodologies": [
+      {
+        "method": "Revenue Multiple",
+        "description": "Based on current revenue",
+        "analysis": "Current revenue: $380K (12 deals). With 2 law firm partnerships and strong pipeline ($2.3M), could reach $1.5M+ revenue in next 12 months. FinTech/LegalTech SaaS typically valued at 8-15x revenue. At seed stage: $1.5M × 8-12x = $12-18M.",
+        "implied_valuation": "$12-18M",
+        "weight": "30%"
+      },
+      {
+        "method": "Comparable Companies",
+        "description": "Virtual data room and legal tech comparables",
+        "comparables": [
+          {
+            "company": "Doxly (seed round)",
+            "valuation": "$10M post",
+            "metrics": "Legal transaction management, $200K revenue"
+          },
+          {
+            "company": "Harvey (AI legal - Series A)",
+            "valuation": "$150M post",
+            "metrics": "AI for legal research, $2M ARR, but inflated AI valuations"
+          },
+          {
+            "company": "Casetext (before acquisition)",
+            "valuation": "$27M Series B",
+            "metrics": "Legal AI research, $5M ARR at Series B"
+          }
+        ],
+        "analysis": "AI legal tech is hot (Harvey raised at high multiple). More traditional comp is Doxly at $10M post with $200K revenue. We have $380K revenue, stronger tech, law firm partnerships. $15M post is justified.",
+        "implied_valuation": "$13-16M post",
+        "weight": "25%"
+      },
+      {
+        "method": "Berkus Method",
+        "description": "Value assigned to qualitative factors (pre-revenue approach adapted)",
+        "factors": [
+          {"factor": "Sound Idea (basic value)", "value": "$1M"},
+          {"factor": "Prototype (reduces technology risk)", "value": "$1M"},
+          {"factor": "Quality Management Team", "value": "$2M"},
+          {"factor": "Strategic relationships (law firm partnerships)", "value": "$1.5M"},
+          {"factor": "Product rollout/sales ($380K revenue)", "value": "$2.5M"}
+        ],
+        "total_value": "$8M",
+        "adjustment": "Add $4M for strong traction and AI capability premium",
+        "implied_valuation": "$12M pre-money",
+        "weight": "20%"
+      },
+      {
+        "method": "VC Method",
+        "description": "Working backwards from exit",
+        "assumptions": {
+          "exit_valuation": "$300M (acquisition by Thomson Reuters, LexisNexis, or Intralinks)",
+          "time_to_exit": "6 years",
+          "target_return": "15x for seed",
+          "retention": "Seed investors hold 6.7% at exit (dilution from 20% to 6.7%)"
+        },
+        "calculation": "Investor needs $3M → $45M return. Exit value × retention = $300M × 6.7% = $20M. To get $45M, need higher ownership or higher exit. Alternatively: $300M / 15 = $20M post-money, but with dilution factored in: $20M / 0.67 = $14.9M post-money valuation now.",
+        "implied_valuation": "$12-15M post",
+        "weight": "25%"
+      }
+    ],
+    "weighted_valuation": "$14.2M post-money",
+    "valuation_justification": "The $12M pre / $15M post valuation is justified by: (1) $380K revenue with strong pipeline ($2.3M), (2) Strategic law firm partnerships providing distribution, (3) Strong founding team with M&A and AI expertise, (4) Large market ($5.2B VDR market), (5) AI premium in legal tech. Valuation is conservative compared to recent AI legal tech rounds.",
+    "dilution_analysis": {
+      "current_round": "20%",
+      "option_pool": "15%",
+      "future_rounds": "Series A: 20%, Series B: 15%",
+      "total_dilution": "~55%",
+      "founder_ownership_at_exit": "~13-15% each (3 co-founders)"
+    },
+    "sensitivity_analysis": [
+      {
+        "scenario": "Strong growth (50% confidence)",
+        "assumptions": "Reach $2M+ revenue in 12 months, 10+ law firm partnerships",
+        "series_a_valuation": "$50-70M post",
+        "series_a_raise": "$12M",
+        "seed_investor_markup": "3.3-4.7x"
+      },
+      {
+        "scenario": "Base case (35% confidence)",
+        "assumptions": "Reach $1.2M revenue, 5 law firm partnerships",
+        "series_a_valuation": "$35-45M post",
+        "series_a_raise": "$8M",
+        "seed_investor_markup": "2.3-3x"
+      },
+      {
+        "scenario": "Downside (15% confidence)",
+        "assumptions": "M&A market downturn, slower growth to $800K revenue",
+        "outcome": "Bridge round needed or extend runway",
+        "seed_investor_markup": "0.8-1.2x (flat to small markup)"
+      }
+    ],
+    "benchmark_metrics": {
+      "revenue_multiple": "$15M / $380K = 39x revenue",
+      "comparison": "High but justified for AI-enabled legal tech with strong growth",
+      "revenue_per_employee": "$380K / 8 people = $47.5K per employee",
+      "comparison": "Will improve as team scales"
+    }
+  }
+]
